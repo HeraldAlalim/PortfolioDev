@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <rect width="320" height="220" rx="20" fill="#edfdf3"/>
+  <g transform="translate(36 30)">
+    <rect x="0" y="0" width="170" height="160" rx="10" fill="#1c8a5a"/>
+    <path d="M36 30h50v18H36zm0 30h52v18H36zm0 30h48v18H36zm0 30h60v18H36z" fill="#fff" opacity="0.9"/>
+    <path d="M120 30h34v18h-34zm0 30h34v18h-34zm0 30h34v18h-34zm0 30h34v18h-34z" fill="#fff" opacity="0.85"/>
+  </g>
+  <g transform="translate(210 38)">
+    <text x="0" y="28" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#0f172a">Excel</text>
+    <text x="0" y="60" font-size="15" font-family="Arial, sans-serif" fill="#0f172a">Associate</text>
+  </g>
+</svg>
