@@ -39,42 +39,42 @@ const FEATURES = [
   {
     icon: <img src="./Image/HTML.png" alt="HTML logo" className="feature-logo" />,
     title: "HTML",
-    text: "Chart uncharted sectors with live telemetry overlays and drift-corrected star charts.",
+    text: "Building the core structure and semantic framework of web pages to ensure content is accessible, well-organized, and properly interpreted by browsers.",
   },
   {
     icon: <img src="./Image/CSS.png" alt="CSS logo" className="feature-logo" />,
     title: "CSS",
-    text: "Stream vitals from every vessel in the fleet with sub-second latency, even past the belt.",
+    text: "Designing modern visual layouts, applying custom typography and brand styling, and creating responsive UI interfaces that adapt seamlessly across devices.",
   },
   {
     icon: <img src="./Image/JavaScript.png" alt="JavaScript logo" className="feature-logo" />,
     title: "JAVASCRIPT",
-    text: "Keep every crew member aligned across time zones — planetary or otherwise.",
+    text: "Implementing dynamic client-side logic, handling user interactions, manipulating the browser DOM, and integrating asynchronous API communication.",
   },
   {
     icon: <img src="./Image/REACT.png" alt="React logo" className="feature-logo" />,
     title: "REACT",
-    text: "One console to launch, monitor, and debrief every mission from pre-flight to splashdown.",
+    text: "Developing reusable component-based user interfaces, managing complex frontend state efficiently, and building interactive single-page web applications.",
   },
   {
     icon: <img src="./Image/AWS.png" alt="AWS logo" className="feature-logo" />,
     title: "AWS SERVICES",
-    text: "One console to launch, monitor, and debrief every mission from pre-flight to splashdown.",
+    text: "Deploying cloud backend applications, managing database storage, setting up scalable hosting, and configuring secure serverless infrastructure.",
   },
   {
     icon: <img src="./Image/FIGMA.png" alt="Figma logo" className="feature-logo" />,
     title: "FIGMA",
-    text: "One console to launch, monitor, and debrief every mission from pre-flight to splashdown.",
+    text: "Creating interactive UI/UX wireframes, building high-fidelity visual prototypes, and collaborating on design systems before frontend implementation.",
   },
   {
     icon: <img src="./Image/CANVA.png" alt="Canva logo" className="feature-logo" />,
     title: "CANVA",
-    text: "One console to launch, monitor, and debrief every mission from pre-flight to splashdown.",
+    text: "Designing fast promotional assets, social media graphics, presentation decks, logos, and digital media templates.",
   },
   {
     icon: <img src="./Image/NOTION.png" alt="Notion logo" className="feature-logo" />,
     title: "NOTION",
-    text: "One console to launch, monitor, and debrief every mission from pre-flight to splashdown.",
+    text: "Centralizing project documentation, managing workflow roadmaps, tracking task backlogs, and maintaining personal or team knowledge bases.",
   },
 ];
 
