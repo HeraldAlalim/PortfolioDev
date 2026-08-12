@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Herald Portfolio</title>
+
+<!-- Fonts: Space Grotesk for display, Inter for body -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Starfield canvas sits behind everything -->
+<canvas id="starfield"></canvas>
+<div class="nebula-glow nebula-glow--violet"></div>
+<div class="nebula-glow nebula-glow--magenta"></div>
+
+<div id="root"></div>
+
+<!-- React 18 + ReactDOM (CDN, production builds) -->
+<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+<!-- Babel standalone lets us write JSX directly in app.jsx without a build step -->
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+<script src="starfield.js"></script>
+<script type="text/babel" src="app.jsx"></script>
+
+</body>
+</html>
