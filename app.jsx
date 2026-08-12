@@ -1,5 +1,3 @@
-const { useState } = React;
-
 /* ---------------------------------------------------------------------- */
 /* Icons — tiny inline SVGs, no external icon library needed              */
 /* ---------------------------------------------------------------------- */
@@ -100,7 +98,7 @@ function Navbar() {
         </a>
         <a href="#console">
           <span className="nav-icon" aria-hidden="true">✦</span>
-          Project
+          Projects
         </a>
         <a href="#cta">
           <span className="nav-icon" aria-hidden="true">◎</span>
@@ -239,8 +237,6 @@ function ConsoleSection() {
 }
 
 function CtaBand() {
-  const [sent, setSent] = useState(false);
-
   return (
     <section className="cta-band glass" id="cta">
       <h2>Certifications and Trainings</h2>
