@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experience | Herald Vann D. Alalim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    /* --------------------------------------------------------------------------
+       Herald's Cosmic Design System Tokens:
+       Background Void:   #0A1D2D
+       Cosmic Blue:       #56BA8A
+       Nebula Magenta:    #7ED9A8
+       Nebula Violet:     #00A8E8
+       Star White:        #f4f2ff
+       Star Dim:          #a8a4c0
+       -------------------------------------------------------------------------- */
+    :root {
+      --bg-void: #0A1D2D;
+      --bg-deep: #05040a;
+      --cosmic-blue: #56BA8A;
+      --nebula-magenta: #7ED9A8;
+      --nebula-violet: #00A8E8;
+      --star-white: #f4f2ff;
+      --star-dim: #a8a4c0;
+      --glass-bg: rgba(255, 255, 255, 0.045);
+      --glass-bg-hi: rgba(255, 255, 255, 0.09);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --glass-border-hi: rgba(255, 255, 255, 0.28);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-void);
+      background-image: radial-gradient(circle at 50% 0%, #102a40 0%, var(--bg-void) 70%);
+      color: var(--star-white);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      padding: 60px 20px;
+      min-height: 100vh;
+    }
+
+    .kpo-container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    /* Header styling */
+    .kpo-header {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 44px;
+    }
+
+    .kpo-kicker-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .kpo-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Space Grotesk', sans-serif;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      color: var(--cosmic-blue);
+      background: rgba(86, 186, 138, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(86, 186, 138, 0.28);
+    }
+
+    .kpo-dates-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--nebula-magenta);
+      background: rgba(126, 217, 168, 0.08);
+      border: 1px solid rgba(126, 217, 168, 0.2);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .kpo-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2rem, 4vw, 2.6rem);
+      font-weight: 700;
+      color: var(--star-white);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .kpo-subtitle {
+      font-size: 0.98rem;
+      color: var(--star-dim);
+      line-height: 1.6;
+    }
+
+    /* Unified Contacts Bar */
+    .kpo-contact-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .kpo-contact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--star-white);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .kpo-contact-pill:hover {
+      background: rgba(86, 186, 138, 0.15);
+      border-color: var(--cosmic-blue);
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 14px rgba(86, 186, 138, 0.2);
+    }
+
+    .kpo-contact-whatsapp:hover {
+      background: rgba(37, 211, 102, 0.15);
+      border-color: #25d366;
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.25);
+    }
+
+    /* Timeline card stack */
+    .kpo-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .kpo-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .kpo-card:hover {
+      transform: translateY(-4px);
+      background: var(--glass-bg-hi);
+      border-color: rgba(126, 217, 168, 0.35);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5), 0 0 30px rgba(126, 217, 168, 0.08);
+    }
+
+    .kpo-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .kpo-title-block {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .kpo-company-img {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.04);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      flex-shrink: 0;
+    }
+
+    .kpo-company-line {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .kpo-company {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--star-white);
+    }
+
+    .kpo-type-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--nebula-magenta);
+      background: rgba(126, 217, 168, 0.12);
+      border: 1px solid rgba(126, 217, 168, 0.28);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .kpo-role {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--cosmic-blue);
+      margin-top: 2px;
+    }
+
+    .kpo-card-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--star-dim);
+      background: rgba(255, 255, 255, 0.04);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      white-space: nowrap;
+    }
+
+    .kpo-lead {
+      font-size: 0.96rem;
+      color: var(--star-white);
+      opacity: 0.92;
+      font-weight: 450;
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+
+    /* Video Container & Player */
+    .kpo-video-container {
+      margin: 18px 0 20px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      position: relative;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .kpo-video-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      background: rgba(10, 29, 45, 0.85);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--cosmic-blue);
+      backdrop-filter: blur(8px);
+    }
+
+    .kpo-video-player {
+      width: 100%;
+      max-height: 480px;
+      display: block;
+      background: #000;
+      outline: none;
+    }
+
+    .kpo-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 18px;
+    }
+
+    .kpo-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--star-dim);
+      line-height: 1.55;
+    }
+
+    .kpo-bullet-marker {
+      color: var(--nebula-magenta);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .kpo-skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .kpo-skill-chip {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--star-dim);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 4px 11px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .kpo-skill-chip:hover {
+      color: var(--star-white);
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(126, 217, 168, 0.3);
+    }
+
+    .kpo-skill-highlight {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, rgba(86, 186, 138, 0.2), rgba(0, 168, 232, 0.2));
+      border-color: var(--nebula-magenta);
+      color: var(--star-white);
+      font-weight: 600;
+    }
+
+    /* Collapsible Details & Responsive Grid for 30 URLs */
+    .kpo-collapsible-wrapper {
+      margin-top: 22px;
+    }
+
+    details.kpo-disclosure {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    details.kpo-disclosure[open] {
+      border-color: rgba(126, 217, 168, 0.35);
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    summary.kpo-summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      user-select: none;
+      transition: background 0.2s ease;
+    }
+
+    summary.kpo-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary.kpo-summary:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .kpo-summary-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .kpo-summary-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--star-white);
+    }
+
+    .kpo-summary-sub {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--star-dim);
+    }
+
+    .kpo-summary-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .kpo-counter {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--cosmic-blue);
+      background: rgba(86, 186, 138, 0.15);
+      border: 1px solid rgba(86, 186, 138, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .kpo-chevron {
+      color: var(--nebula-magenta);
+      transition: transform 0.25s ease;
+    }
+
+    details.kpo-disclosure[open] .kpo-chevron {
+      transform: rotate(180deg);
+    }
+
+    .kpo-disclosure-body {
+      padding: 14px 20px 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(10, 29, 45, 0.4);
+    }
+
+    /* Filter pills and search inside disclosure */
+    .kpo-controls-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .kpo-filter-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .kpo-filter-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--star-dim);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .kpo-filter-btn:hover {
+      color: var(--star-white);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .kpo-filter-btn.is-active {
+      color: var(--bg-void);
+      background: var(--cosmic-blue);
+      border-color: var(--cosmic-blue);
+      font-weight: 700;
+    }
+
+    .kpo-search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .kpo-search-icon {
+      position: absolute;
+      left: 12px;
+      color: var(--star-dim);
+      pointer-events: none;
+    }
+
+    .kpo-search-input {
+      font-family: inherit;
+      font-size: 0.82rem;
+      padding: 7px 14px 7px 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--star-white);
+      outline: none;
+      min-width: 230px;
+      transition: all 0.2s ease;
+    }
+
+    .kpo-search-input::placeholder {
+      color: var(--star-dim);
+      opacity: 0.7;
+    }
+
+    .kpo-search-input:focus {
+      border-color: var(--nebula-magenta);
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 0 0 3px rgba(126, 217, 168, 0.2);
+    }
+
+    /* The responsive grid of live URLs */
+    .kpo-locations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 10px;
+    }
+
+    .kpo-location-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      color: var(--star-white);
+      transition: all 0.2s ease;
+    }
+
+    .kpo-location-pill:hover,
+    .kpo-location-pill:focus-visible {
+      border-color: var(--nebula-magenta);
+      background: rgba(126, 217, 168, 0.12);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 168, 232, 0.2);
+      outline: none;
+    }
+
+    .kpo-loc-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .kpo-loc-pin {
+      color: var(--cosmic-blue);
+      flex-shrink: 0;
+    }
+
+    .kpo-loc-name {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--star-white);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .kpo-loc-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .kpo-loc-region {
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--cosmic-blue);
+      background: rgba(86, 186, 138, 0.12);
+      border: 1px solid rgba(86, 186, 138, 0.25);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .kpo-loc-arrow {
+      color: var(--nebula-magenta);
+      transition: transform 0.2s ease;
+    }
+
+    .kpo-location-pill:hover .kpo-loc-arrow {
+      transform: translate(2px, -2px);
+    }
+
+    .kpo-disclosure-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.1);
+      font-size: 0.78rem;
+      color: var(--star-dim);
+    }
+
+    .kpo-verified-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+      color: var(--nebula-magenta);
+    }
+
+    /* Card Contact Links */
+    .kpo-card-contacts {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.09);
+    }
+
+    .kpo-contact-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--star-dim);
+    }
+
+    @media (max-width: 640px) {
+      .kpo-card { padding: 22px 18px; }
+      .kpo-card-top { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .kpo-locations-grid { grid-template-columns: 1fr; }
+      .kpo-search-input { min-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="kpo-container" id="experience" aria-label="Experience">
+    
+    <!-- Section Header -->
+    <header class="kpo-header">
+      <div class="kpo-kicker-wrap">
+        <span class="kpo-kicker">
+          <i data-lucide="briefcase" style="width:14px;height:14px;"></i>
+          KPO Work Experience
+        </span>
+        <span class="kpo-dates-pill">
+          <i data-lucide="calendar" style="width:13px;height:13px;"></i>
+          Aug 03, 2026 – Oct 28, 2026
+        </span>
+      </div>
+      <h2 class="kpo-title">Experience</h2>
+      <p class="kpo-subtitle">
+        A comprehensive record of client projects completed during the August – October 2026 KPO cycle,
+        spanning SEO web architecture, QA defect triage, and AI-powered digital media.
+      </p>
+
+      <!-- Unified Contacts Bar -->
+      <div class="kpo-contact-bar" aria-label="KPO Contacts">
+        <a
+          href="mailto:melissad@kpoarchitecture.co.uk"
+          className="kpo-contact-pill"
+          class="kpo-contact-pill"
+          title="Email Melissa D. at melissad@kpoarchitecture.co.uk"
+        >
+          <i data-lucide="mail" style="width:14px;height:14px;"></i>
+          <span>melissad@kpoarchitecture.co.uk</span>
+        </a>
+        <a
+          href="https://wa.me/447741654362"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="kpo-contact-pill kpo-contact-whatsapp"
+          title="Chat on WhatsApp +44 7741 654362"
+        >
+          <i data-lucide="message-circle" style="width:14px;height:14px;"></i>
+          <span>WhatsApp: +44 7741 654362</span>
+        </a>
+      </div>
+    </header>
+
+    <div class="kpo-timeline">
+
+      <!-- ITEM 1: KPO ARCHITECTURE -->
+      <article class="kpo-card">
+        <div class="kpo-card-top">
+          <div class="kpo-title-block">
+            <img src="./Image/KPOarchitecture.jpg" alt="KPO Architecture logo" class="kpo-company-img" />
+            <div>
+              <div class="kpo-company-line">
+                <h3 class="kpo-company">KPO Architecture</h3>
+                <span class="kpo-type-badge">Host Organization</span>
+              </div>
+              <h4 class="kpo-role">Architectural Media &amp; Digital Operations</h4>
+            </div>
+          </div>
+          <time class="kpo-card-date">
+            <i data-lucide="calendar" style="width:13px;height:13px;"></i>
+            Aug 03, 2026 – Oct 28, 2026
+          </time>
+        </div>
+
+        <p class="kpo-lead">
+          Spearheaded digital workflow operations and produced immersive architectural walkthrough media rendering spatial blueprints into dynamic visual presentations.
+        </p>
+
+        <!-- Autoplaying Immersive Video -->
+        <div class="kpo-video-container">
+          <div class="kpo-video-badge">
+            <i data-lucide="sparkles" style="width:13px;height:13px;"></i>
+            <span>Immersive 3D Walkthrough • Autoplay</span>
+          </div>
+          <video
+            src="./video/Immersive Video1.mp4"
+            autoplay
+            loop
+            muted
+            playsinline
+            controls
+            preload="metadata"
+            class="kpo-video-player"
+            title="KPO Architecture 3D Walkthrough"
+          ></video>
+        </div>
+
+        <ul class="kpo-bullets">
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Engineered automated, high-fidelity 3D spatial walkthrough videos featuring cinematic camera paths and architectural lighting.</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Coordinated with project supervisor Melissa D. across technical deliverables, digital assets, and cross-functional team pipelines.</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Delivered production-ready visual media assets for client architectural presentations and online showcases.</span>
+          </li>
+        </ul>
+
+        <div class="kpo-skills" aria-label="Skills Used">
+          <span class="kpo-skill-chip">3D Spatial Video</span>
+          <span class="kpo-skill-chip">Architectural Walkthroughs</span>
+          <span class="kpo-skill-chip">Immersive Media</span>
+          <span class="kpo-skill-chip">Motion Rendering</span>
+          <span class="kpo-skill-chip">Client Coordination</span>
+        </div>
+
+        <div class="kpo-card-contacts" aria-label="Contacts for KPO Architecture">
+          <span class="kpo-contact-label">Contact:</span>
+          <a href="mailto:melissad@kpoarchitecture.co.uk" class="kpo-contact-pill">
+            <i data-lucide="mail" style="width:13px;height:13px;"></i>
+            <span>melissad@kpoarchitecture.co.uk</span>
+          </a>
+          <a href="https://wa.me/447741654362" target="_blank" rel="noopener noreferrer" class="kpo-contact-pill kpo-contact-whatsapp">
+            <i data-lucide="message-circle" style="width:13px;height:13px;"></i>
+            <span>WhatsApp: +44 7741 654362</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ITEM 2: JDL DELIVERIES -->
+      <article class="kpo-card">
+        <div class="kpo-card-top">
+          <div class="kpo-title-block">
+            <img src="./Image/JDL-Logo.png" alt="JDL Deliveries logo" class="kpo-company-img" />
+            <div>
+              <div class="kpo-company-line">
+                <h3 class="kpo-company">JDL Deliveries</h3>
+                <span class="kpo-type-badge">30 Live Pages</span>
+              </div>
+              <h4 class="kpo-role">Web Development &amp; SEO</h4>
+            </div>
+          </div>
+          <time class="kpo-card-date">
+            <i data-lucide="calendar" style="width:13px;height:13px;"></i>
+            Aug 03, 2026 – Oct 28, 2026
+          </time>
+        </div>
+
+        <p class="kpo-lead">
+          Engineered and launched 30 SEO-optimized regional landing pages targeting Kent and key UK delivery hubs to expand organic search footprint.
+        </p>
+
+        <ul class="kpo-bullets">
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Built semantically structured, mobile-first landing pages tailored for local SEO visibility and rapid indexing.</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Integrated regional schema data, optimized metadata, and implemented localized keyword routing across UK delivery corridors.</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Deployed high-performance, accessible pages resulting in cleaner site navigation and improved local lead generation.</span>
+          </li>
+        </ul>
+
+        <div class="kpo-skills" aria-label="Skills Used">
+          <span class="kpo-skill-chip">HTML5</span>
+          <span class="kpo-skill-chip">CSS3 / Flex &amp; Grid</span>
+          <span class="kpo-skill-chip">Local SEO</span>
+          <span class="kpo-skill-chip">Technical SEO</span>
+          <span class="kpo-skill-chip">URL Architecture</span>
+          <span class="kpo-skill-chip">Responsive UI</span>
+        </div>
+
+        <!-- 30 Location URLs Collapsible Drawer -->
+        <div class="kpo-collapsible-wrapper">
+          <details class="kpo-disclosure">
+            <summary class="kpo-summary">
+              <div class="kpo-summary-left">
+                <i data-lucide="folder" class="kpo-folder-icon" style="color:var(--cosmic-blue);width:20px;height:20px;"></i>
+                <div>
+                  <strong class="kpo-summary-title">View Live SEO Landing Pages</strong>
+                  <span class="kpo-summary-sub">30 location pages built &amp; indexed across the UK</span>
+                </div>
+              </div>
+              <div class="kpo-summary-right">
+                <span class="kpo-counter">30 URLs</span>
+                <i data-lucide="chevron-down" class="kpo-chevron" style="width:18px;height:18px;"></i>
+              </div>
+            </summary>
+
+            <div class="kpo-disclosure-body">
+              <div class="kpo-controls-row">
+                <div class="kpo-filter-tabs">
+                  <button type="button" class="kpo-filter-btn is-active" data-region="all">All (30)</button>
+                  <button type="button" class="kpo-filter-btn" data-region="Kent">Kent</button>
+                  <button type="button" class="kpo-filter-btn" data-region="South West">South West</button>
+                  <button type="button" class="kpo-filter-btn" data-region="South Coast">South Coast</button>
+                  <button type="button" class="kpo-filter-btn" data-region="Midlands">Midlands</button>
+                  <button type="button" class="kpo-filter-btn" data-region="Yorkshire">Yorkshire</button>
+                </div>
+                <div class="kpo-search-box">
+                  <i data-lucide="search" class="kpo-search-icon" style="width:14px;height:14px;"></i>
+                  <input type="text" id="loc-search" class="kpo-search-input" placeholder="Search location (e.g. Sidcup, Devon)..." />
+                </div>
+              </div>
+
+              <!-- 30 Links Grid -->
+              <div class="kpo-locations-grid" id="locations-grid">
+                <!-- Kent -->
+                <a href="https://www.jdldeliveries.com/locations/ramsgate" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Kent">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Ramsgate</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Kent</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/locations/sidcup" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Kent">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Sidcup</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Kent</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/locations/southfleet" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Kent">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Southfleet</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Kent</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/locations/strood" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Kent">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Strood</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Kent</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/locations/swanley" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Kent">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Swanley</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Kent</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/locations/tenterden" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Kent">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Tenterden</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Kent</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/locations/teynham" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Kent">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Teynham</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Kent</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+
+                <!-- South West -->
+                <a href="https://www.jdldeliveries.com/terms/other-locations/cornwall/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Cornwall</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/devon/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Devon</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/dorset/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Dorset</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/gloucestershire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Gloucestershire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/delivery-locations/gloucester" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Gloucester</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/somerset/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Somerset</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/wiltshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Wiltshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/st-austell/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">St Austell</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/exmouth/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South West">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Exmouth</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South West</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+
+                <!-- South Coast -->
+                <a href="https://www.jdldeliveries.com/terms/other-locations/bournemouth/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="South Coast">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Bournemouth</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">South Coast</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+
+                <!-- Midlands -->
+                <a href="https://www.jdldeliveries.com/terms/other-locations/herefordshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Herefordshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/hereford" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Hereford</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/shropshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Shropshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/staffordshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Staffordshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/stafford" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Stafford</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/warwickshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Warwickshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/worcestershire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Worcestershire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/worcester" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Worcester</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/solihull/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Midlands">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">Solihull</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Midlands</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+
+                <!-- Yorkshire -->
+                <a href="https://www.jdldeliveries.com/terms/other-locations/east-riding-of-yorkshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Yorkshire">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">East Riding of Yorkshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Yorkshire</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/north-yorkshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Yorkshire">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">North Yorkshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Yorkshire</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/south-yorkshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Yorkshire">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">South Yorkshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Yorkshire</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+                <a href="https://www.jdldeliveries.com/terms/other-locations/west-yorkshire/" target="_blank" rel="noopener noreferrer" class="kpo-location-pill" data-region="Yorkshire">
+                  <div class="kpo-loc-left"><i data-lucide="map-pin" class="kpo-loc-pin" style="width:14px;height:14px;"></i><span class="kpo-loc-name">West Yorkshire</span></div>
+                  <div class="kpo-loc-right"><span class="kpo-loc-region">Yorkshire</span><i data-lucide="external-link" class="kpo-loc-arrow" style="width:13px;height:13px;"></i></div>
+                </a>
+              </div>
+
+              <div class="kpo-disclosure-footer">
+                <span>Verified live URL directory for JDL Deliveries client deployment.</span>
+                <span class="kpo-verified-tag">
+                  <i data-lucide="check-circle" style="width:14px;height:14px;"></i>
+                  30 Pages Validated
+                </span>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div class="kpo-card-contacts" aria-label="Contacts for JDL Deliveries">
+          <span class="kpo-contact-label">Contact:</span>
+          <a href="mailto:melissad@kpoarchitecture.co.uk" class="kpo-contact-pill">
+            <i data-lucide="mail" style="width:13px;height:13px;"></i>
+            <span>melissad@kpoarchitecture.co.uk</span>
+          </a>
+          <a href="https://wa.me/447741654362" target="_blank" rel="noopener noreferrer" class="kpo-contact-pill kpo-contact-whatsapp">
+            <i data-lucide="message-circle" style="width:13px;height:13px;"></i>
+            <span>WhatsApp: +44 7741 654362</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ITEM 3: SANTA ANA GIN -->
+      <article class="kpo-card">
+        <div class="kpo-card-top">
+          <div class="kpo-title-block">
+            <img src="./Image/Santa Ana Gin.jpg" alt="Santa Ana Gin logo" class="kpo-company-img" />
+            <div>
+              <div class="kpo-company-line">
+                <h3 class="kpo-company">Santa Ana Gin</h3>
+                <span class="kpo-type-badge">AI-Generated Video</span>
+              </div>
+              <h4 class="kpo-role">Content Creation</h4>
+            </div>
+          </div>
+          <time class="kpo-card-date">
+            <i data-lucide="calendar" style="width:13px;height:13px;"></i>
+            Aug 03, 2026 – Oct 28, 2026
+          </time>
+        </div>
+
+        <p class="kpo-lead">
+          Created immersive, AI-generated promotional video commercials crafted to showcase brand heritage, luxury aesthetic, and cocktail mixology.
+        </p>
+
+        <!-- Video Player -->
+        <div class="kpo-video-container">
+          <div class="kpo-video-badge">
+            <i data-lucide="sparkles" style="width:13px;height:13px;"></i>
+            <span>AI-Generated Promotional Commercial • With Subs</span>
+          </div>
+          <video
+            src="./video/Santa Ana Gin Commercial Video-WithSubs.mp4"
+            controls
+            playsinline
+            preload="metadata"
+            class="kpo-video-player"
+            title="Santa Ana Gin Commercial Video"
+          ></video>
+        </div>
+
+        <ul class="kpo-bullets">
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Produced and edited AI-powered commercial video assets aligned with the brand's premium tropical art-deco visual identity.</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Conducted narrative pacing, dynamic transitions, color correction, subtitle synchronization, and audio mastering.</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Delivered broadcast-ready creative video assets highlighting botanical ingredients and signature cocktail serves.</span>
+          </li>
+        </ul>
+
+        <div class="kpo-skills" aria-label="Skills Used">
+          <span class="kpo-skill-chip">AI Video Generation</span>
+          <span class="kpo-skill-chip">Commercial Video Production</span>
+          <span class="kpo-skill-chip">Motion Design</span>
+          <span class="kpo-skill-chip">Visual Storytelling</span>
+          <span class="kpo-skill-chip">Brand Marketing</span>
+        </div>
+
+        <div class="kpo-card-contacts" aria-label="Contacts for Santa Ana Gin">
+          <span class="kpo-contact-label">Contact:</span>
+          <a href="mailto:melissad@kpoarchitecture.co.uk" class="kpo-contact-pill">
+            <i data-lucide="mail" style="width:13px;height:13px;"></i>
+            <span>melissad@kpoarchitecture.co.uk</span>
+          </a>
+          <a href="https://wa.me/447741654362" target="_blank" rel="noopener noreferrer" class="kpo-contact-pill kpo-contact-whatsapp">
+            <i data-lucide="message-circle" style="width:13px;height:13px;"></i>
+            <span>WhatsApp: +44 7741 654362</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ITEM 4: LUCKYCAT -->
+      <article class="kpo-card">
+        <div class="kpo-card-top">
+          <div class="kpo-title-block">
+            <img src="./Image/LuckyCat.png" alt="LuckyCat logo" class="kpo-company-img" />
+            <div>
+              <div class="kpo-company-line">
+                <h3 class="kpo-company">LuckyCat</h3>
+                <span class="kpo-type-badge">QA &amp; Social Media</span>
+              </div>
+              <h4 class="kpo-role">QA &amp; Social Management</h4>
+            </div>
+          </div>
+          <time class="kpo-card-date">
+            <i data-lucide="calendar" style="width:13px;height:13px;"></i>
+            Aug 03, 2026 – Oct 28, 2026
+          </time>
+        </div>
+
+        <p class="kpo-lead">
+          Spearheaded daily quality assurance testing workflows and handled social media video publishing for the @herald_alalim profile.
+        </p>
+
+        <ul class="kpo-bullets">
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Conducted daily cross-browser and usability quality assurance, reporting software bugs with reproduction steps to improve product stability.</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Created, scheduled, and published engaging video content series to the official profile @herald_alalim.</span>
+          </li>
+          <li>
+            <i data-lucide="check-circle-2" class="kpo-bullet-marker" style="width:16px;height:16px;"></i>
+            <span>Monitored social channel metrics and refined video content strategies based on audience engagement feedback.</span>
+          </li>
+        </ul>
+
+        <div class="kpo-skills" aria-label="Skills Used">
+          <span class="kpo-skill-chip">Quality Assurance (QA)</span>
+          <span class="kpo-skill-chip">Bug Tracking &amp; Reporting</span>
+          <span class="kpo-skill-chip">Social Media Management</span>
+          <span class="kpo-skill-chip">Video Publishing</span>
+          <span class="kpo-skill-chip kpo-skill-highlight">
+            <i data-lucide="at-sign" style="width:13px;height:13px;"></i>
+            Profile: @herald_alalim
+          </span>
+        </div>
+
+        <div class="kpo-card-contacts" aria-label="Contacts for LuckyCat">
+          <span class="kpo-contact-label">Contact:</span>
+          <a href="mailto:melissad@kpoarchitecture.co.uk" class="kpo-contact-pill">
+            <i data-lucide="mail" style="width:13px;height:13px;"></i>
+            <span>melissad@kpoarchitecture.co.uk</span>
+          </a>
+          <a href="https://wa.me/447741654362" target="_blank" rel="noopener noreferrer" class="kpo-contact-pill kpo-contact-whatsapp">
+            <i data-lucide="message-circle" style="width:13px;height:13px;"></i>
+            <span>WhatsApp: +44 7741 654362</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Initialize Lucide Icons and Filtering -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      const filterBtns = document.querySelectorAll('.kpo-filter-btn');
+      const searchInput = document.getElementById('loc-search');
+      const locationPills = document.querySelectorAll('.kpo-location-pill');
+
+      let currentRegion = 'all';
+      let currentQuery = '';
+
+      function applyFilters() {
+        locationPills.forEach(pill => {
+          const pillRegion = pill.getAttribute('data-region');
+          const pillName = pill.querySelector('.kpo-loc-name').textContent.toLowerCase();
+
+          const matchesRegion = (currentRegion === 'all' || pillRegion.toLowerCase() === currentRegion.toLowerCase());
+          const matchesSearch = (!currentQuery || pillName.includes(currentQuery));
+
+          if (matchesRegion && matchesSearch) {
+            pill.style.display = 'flex';
+          } else {
+            pill.style.display = 'none';
+          }
+        });
+      }
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          currentRegion = btn.getAttribute('data-region');
+          applyFilters();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          currentQuery = e.target.value.trim().toLowerCase();
+          applyFilters();
+        });
+      }
+    });
+  </script>
+</body>
+</html>
