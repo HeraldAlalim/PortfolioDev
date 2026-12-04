@@ -17,9 +17,10 @@
     let shootingStars = [];
     let isVisible = true;
     let rafId = null;
+    let lastFrame = 0;
 
-    const STAR_DENSITY = 0.0001; // crisp, lightweight density
-    const SHOOTING_CHANCE = 0.004;
+    const STAR_DENSITY = 0.00007; // crisp, lightweight density
+    const SHOOTING_CHANCE = 0.025;
 
     function resize() {
       const parent = canvas.parentElement;
@@ -29,7 +30,7 @@
     }
 
     function seedStars() {
-      const count = Math.min(180, Math.floor(width * height * STAR_DENSITY));
+      const count = Math.min(90, Math.floor(width * height * STAR_DENSITY));
       stars = new Array(count).fill(0).map(() => ({
         x: Math.random() * width,
         y: Math.random() * height,
@@ -44,11 +45,11 @@
 
     function spawnShootingStar() {
       shootingStars.push({
-        x: Math.random() * width * 0.7,
-        y: Math.random() * height * 0.35,
-        len: Math.random() * 100 + 60,
-        speed: Math.random() * 7 + 6,
-        angle: (Math.PI / 180) * (30 + Math.random() * 18),
+        x: Math.random() * width * 0.9,
+        y: Math.random() * height * 0.55,
+        len: Math.random() * 140 + 80,
+        speed: Math.random() * 9 + 7,
+        angle: (Math.PI / 180) * (25 + Math.random() * 25),
         life: 1,
       });
     }
@@ -58,6 +59,12 @@
         rafId = null;
         return;
       }
+
+      if (time - lastFrame < 33) {
+        rafId = requestAnimationFrame(draw);
+        return;
+      }
+      lastFrame = time;
 
       ctx.clearRect(0, 0, width, height);
 
@@ -74,7 +81,7 @@
         ctx.fill();
       }
 
-      if (Math.random() < SHOOTING_CHANCE && shootingStars.length < 2) {
+      if (Math.random() < SHOOTING_CHANCE && shootingStars.length < 5) {
         spawnShootingStar();
       }
 

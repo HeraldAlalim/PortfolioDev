@@ -262,21 +262,22 @@ const JDL_LOCATIONS = [
 const EXPERIENCES = [
   {
     id: "kpo-architecture",
+    layoutClass: "kpo-card--r1-left",
     company: "KPO Architecture",
     role: "Architectural Media & Digital Operations",
-    period: "August 03, 2026 – October 28, 2026",
+    period: "Aug 03 – Oct 28, 2026",
     badge: "Host Organization",
     image: "./Image/KPOarchitecture.jpg",
     video: "./video/Immersive Video1.mp4",
     autoPlayVideo: true,
-    videoLabel: "Immersive 3D Walkthrough • Autoplay",
-    lead: "Spearheaded digital workflow operations and produced immersive architectural walkthrough media rendering spatial blueprints into dynamic visual presentations.",
-    bullets: [
+    lead: "Started in 2020 by Andrew Cruttenden in Kent, UK, KPO Architecture connects British architectural management with designers and engineers in the Philippines to deliver 2D CAD, 3D modeling, BIM, and renderings.",
+    contributionSummary: "Spearheaded digital workflow operations and produced immersive 3D architectural walkthrough media for client presentations.",
+    contributions: [
       "Engineered automated, high-fidelity 3D spatial walkthrough videos featuring cinematic camera paths and architectural lighting.",
       "Coordinated with project supervisor Melissa D. across technical deliverables, digital assets, and cross-functional team pipelines.",
       "Delivered production-ready visual media assets for client architectural presentations and online showcases.",
     ],
-    skills: ["3D Spatial Video", "Architectural Walkthroughs", "Immersive Media", "Motion Rendering", "Client Coordination"],
+    skills: ["3D Spatial Video", "Architectural Walkthroughs", "Immersive Media", "Motion Rendering"],
     hasLiveLinks: false,
     contact: {
       email: "melissad@kpoarchitecture.co.uk",
@@ -286,21 +287,22 @@ const EXPERIENCES = [
   },
   {
     id: "santa-ana",
+    layoutClass: "kpo-card--r1-right",
     company: "Santa Ana Gin",
     role: "Content Creation",
-    period: "August 03, 2026 – October 28, 2026",
-    badge: "AI-Generated Video",
+    period: "Aug 03 – Oct 28, 2026",
+    badge: "Brand Creative",
     image: "./Image/Santa Ana Gin.jpg",
     video: "./video/Santa Ana Gin Commercial Video-WithSubs.mp4",
     autoPlayVideo: true,
-    videoLabel: "AI-Generated Promotional Commercial • With Subs",
-    lead: "Created immersive, AI-generated promotional video commercials crafted to showcase brand heritage, luxury aesthetic, and cocktail mixology.",
-    bullets: [
-      "Produced and edited AI-powered commercial video assets aligned with the brand's premium tropical art-deco visual identity.",
-      "Conducted narrative pacing, dynamic transitions, color correction, subtitle synchronization, and audio mastering.",
-      "Delivered broadcast-ready creative video assets highlighting botanical ingredients and signature cocktail serves.",
+    lead: "Launched in the Philippines in November 2020 by Bleeding Heart Spirits, Santa Ana Gin pays homage to Manila's 1920s Santa Ana Cabaret, pairing native Philippine botanicals with French vacuum distillation and tropical Art Deco design.",
+    contributionSummary: "Created immersive, AI-generated promotional video commercials crafted to showcase brand heritage, luxury aesthetic, and cocktail mixology.",
+    contributions: [
+      "Produced and edited AI-powered commercial video assets aligned with the brand's tropical Art Deco visual identity.",
+      "Handled narrative pacing, dynamic transitions, color correction, subtitle synchronization, and audio mastering.",
+      "Delivered broadcast-ready promotional media highlighting botanical ingredients and signature cocktail serves.",
     ],
-    skills: ["AI Video Generation", "Commercial Video Production", "Motion Design", "Visual Storytelling", "Brand Marketing"],
+    skills: ["AI Video Generation", "Commercial Production", "Motion Design", "Visual Storytelling"],
     hasLiveLinks: false,
     contact: {
       email: "melissad@kpoarchitecture.co.uk",
@@ -310,18 +312,20 @@ const EXPERIENCES = [
   },
   {
     id: "jdl",
+    layoutClass: "kpo-card--r2-left",
     company: "JDL Deliveries",
     role: "Web Development & SEO",
-    period: "August 03, 2026 – October 28, 2026",
-    badge: "30 Live Pages",
+    period: "Aug 03 – Oct 28, 2026",
+    badge: "Web & SEO",
     image: "./Image/JDL-Logo.png",
-    lead: "Engineered and launched 30 SEO-optimized regional landing pages targeting Kent and key UK delivery hubs to expand organic search footprint.",
-    bullets: [
-      "Built semantically structured, mobile-first landing pages tailored for local SEO visibility and rapid indexing.",
+    lead: "Started in 2001 in Kent, UK with a single van and motorcycle, JDL Deliveries has grown into a UK-wide and international courier and transport network operating a diverse commercial fleet.",
+    contributionSummary: "Engineered and launched 30 SEO-optimized regional landing pages targeting Kent and key UK delivery hubs to expand organic search footprint.",
+    contributions: [
+      "Engineered and launched 30 SEO-optimized regional landing pages targeting Kent and key UK delivery hubs.",
       "Integrated regional schema data, optimized metadata, and implemented localized keyword routing across UK delivery corridors.",
-      "Deployed high-performance, accessible pages resulting in cleaner site navigation and improved local lead generation.",
+      "Deployed mobile-first, accessible pages resulting in cleaner navigation and stronger local search visibility.",
     ],
-    skills: ["HTML5", "CSS3 / Flex & Grid", "Local SEO", "Technical SEO", "URL Architecture", "Responsive UI"],
+    skills: ["HTML5 & CSS3", "Local SEO", "Technical SEO", "URL Architecture", "30 Live Pages"],
     hasLiveLinks: true,
     contact: {
       email: "melissad@kpoarchitecture.co.uk",
@@ -331,18 +335,20 @@ const EXPERIENCES = [
   },
   {
     id: "luckycat",
+    layoutClass: "kpo-card--r2-right",
     company: "LuckyCat",
     role: "QA & Social Management",
-    period: "August 03, 2026 – October 28, 2026",
-    badge: "QA & Social Media",
+    period: "Aug 03 – Oct 28, 2026",
+    badge: "QA & Social",
     image: "./Image/LuckyCat.png",
-    lead: "Spearheaded daily quality assurance testing workflows and handled social media video publishing for the @herald_alalim profile.",
-    bullets: [
-      "Conducted daily cross-browser and usability quality assurance, reporting software bugs with reproduction steps to improve product stability.",
-      "Created, scheduled, and published engaging video content series to the official profile @herald_alalim.",
-      "Monitored social channel metrics and refined video content strategies based on audience engagement feedback.",
+    lead: "A digital gaming and social media brand focused on interactive entertainment, product quality, and engaging short-form video content.",
+    contributionSummary: "Spearheaded daily quality assurance testing workflows and managed social media video publishing for the @herald_alalim profile.",
+    contributions: [
+      "Conducted daily cross-browser and usability QA testing, reporting defects with clear reproduction steps.",
+      "Created, scheduled, and published engaging short-form video series to the official @herald_alalim profile.",
+      "Monitored channel engagement metrics and refined content pacing based on audience retention.",
     ],
-    skills: ["Quality Assurance (QA)", "Bug Tracking & Reporting", "Social Media Management", "Video Publishing", "Content Strategy"],
+    skills: ["Quality Assurance (QA)", "Bug Reporting", "Social Media Management", "Video Publishing"],
     profileTag: "@herald_alalim",
     hasLiveLinks: false,
     contact: {
@@ -409,7 +415,28 @@ function useScrollReveal() {
     );
 
     els.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+
+    // Pause autoplay videos when off-screen so scrolling stays 60fps
+    const videos = document.querySelectorAll(".kpo-video-player[autoplay]");
+    const videoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const vid = entry.target;
+          if (entry.isIntersecting) {
+            vid.play().catch(() => {});
+          } else if (!vid.paused) {
+            vid.pause();
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    videos.forEach((v) => videoObserver.observe(v));
+
+    return () => {
+      observer.disconnect();
+      videoObserver.disconnect();
+    };
   }, []);
 }
 
@@ -431,7 +458,7 @@ function Navbar() {
         </a>
         <a href="#projects">
           <Lucide.FolderGit2 size={15} />
-          Personal Projects
+          Projects
         </a>
         <a href="#certifications">
           <Lucide.Award size={15} />
@@ -514,8 +541,8 @@ function HomeHero() {
 
       <div className="home-ticker-bar" aria-label="Development Process">
         <div className="home-ticker-track">
-          {[0, 1].map((dup) => (
-            <div className="home-ticker-items" key={dup} aria-hidden={dup === 1}>
+          {[0, 1, 2, 3].map((dup) => (
+            <div className="home-ticker-items" key={dup} aria-hidden={dup > 0}>
               {WORKFLOW_STEPS.map((step) => (
                 <React.Fragment key={`${dup}-${step}`}>
                   <span className="home-ticker-dot">&bull;</span>
@@ -532,11 +559,14 @@ function HomeHero() {
 
 /* 2. WORK EXPERIENCE — Black & White Galaxy Glassmorphism */
 function ExperienceSection() {
+  const sectionRef = React.useRef(null);
+  const titleGlowRef = React.useRef(null);
+  const [stage, setStage] = React.useState(0); // 0 = Overview, 1..4 = Client Deep Dives
   const [activeRegion, setActiveRegion] = React.useState("All");
   const [searchQuery, setSearchQuery] = React.useState("");
-  const [isListExpanded, setIsListExpanded] = React.useState(false);
 
   const regions = ["All", "Kent", "South West", "Midlands", "Yorkshire"];
+  const stepLabels = ["Overview", "KPO", "Santa Ana", "JDL", "LuckyCat"];
 
   const filteredLocations = JDL_LOCATIONS.filter((loc) => {
     const matchesRegion = activeRegion === "All" || loc.region === activeRegion;
@@ -546,311 +576,495 @@ function ExperienceSection() {
     return matchesRegion && matchesSearch;
   });
 
+  React.useEffect(() => {
+    let ticking = false;
+
+    function updateStage() {
+      const el = sectionRef.current;
+      if (!el) {
+        ticking = false;
+        return;
+      }
+      const rect = el.getBoundingClientRect();
+      const scrollable = el.offsetHeight - window.innerHeight;
+      const progress = scrollable > 0 ? Math.min(1, Math.max(0, -rect.top / scrollable)) : 0;
+
+      let nextStage = 0;
+      if (progress >= 0.78) nextStage = 4;
+      else if (progress >= 0.57) nextStage = 3;
+      else if (progress >= 0.36) nextStage = 2;
+      else if (progress >= 0.15) nextStage = 1;
+
+      setStage((prev) => (prev === nextStage ? prev : nextStage));
+      ticking = false;
+    }
+
+    function onScroll() {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateStage);
+      }
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    updateStage();
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  React.useEffect(() => {
+    const vids = document.querySelectorAll(".kpo-showcase-video");
+    vids.forEach((v) => {
+      const idx = Number(v.getAttribute("data-stage"));
+      if (idx === stage) {
+        v.play().catch(() => {});
+      } else if (!v.paused) {
+        v.pause();
+      }
+    });
+  }, [stage]);
+
+  function jumpToStage(targetIdx) {
+    const el = sectionRef.current;
+    if (!el) return;
+    const sectionTop = window.scrollY + el.getBoundingClientRect().top;
+    const scrollable = el.offsetHeight - window.innerHeight;
+    const ratios = [0, 0.22, 0.44, 0.66, 0.88];
+    window.scrollTo({
+      top: sectionTop + scrollable * ratios[targetIdx],
+      behavior: "smooth",
+    });
+  }
+
   return (
-    <section className="galaxy-section" id="experience" aria-label="Work Experience">
-      <canvas id="galaxy-starfield" aria-hidden="true" />
-      <div className="galaxy-nebula galaxy-nebula--top" aria-hidden="true" />
-      <div className="galaxy-nebula galaxy-nebula--bottom" aria-hidden="true" />
+    <section className="galaxy-section" id="experience" ref={sectionRef} aria-label="Work Experience">
+      <div className="galaxy-sticky-viewport">
+        <canvas id="galaxy-starfield" aria-hidden="true" />
+        <div className="galaxy-blackhole" aria-hidden="true">
+          <div className="galaxy-blackhole-ring" />
+          <div className="galaxy-blackhole-streak" />
+          <div className="galaxy-blackhole-core" />
+        </div>
 
-      <div className="kpo-container">
-        <header className="kpo-header reveal">
-          <div className="kpo-kicker-wrap">
-            <span className="kpo-kicker">
-              <Lucide.Briefcase size={14} />
-              KPO Work Experience
-            </span>
-            <span className="kpo-dates-pill">
-              <Lucide.Calendar size={13} />
-              Aug 03, 2026 – Oct 28, 2026
-            </span>
-          </div>
-          <h2 className="kpo-title">Experience</h2>
-          <p className="kpo-subtitle">
-            A comprehensive record of client projects completed during the August – October 2026 KPO cycle,
-            spanning SEO web architecture, QA defect triage, and AI-powered digital media.
-          </p>
+        <div className="kpo-container">
+          <header className={`kpo-header ${stage > 0 ? "is-receded" : ""}`}>
+            <div className="kpo-kicker-wrap">
+              <span className="kpo-kicker">
+                <Lucide.Briefcase size={14} />
+                KPO Work Experience
+              </span>
+              <span className="kpo-dates-pill">
+                <Lucide.Calendar size={13} />
+                Aug 03, 2026 – Oct 28, 2026
+              </span>
+            </div>
 
-          <div className="kpo-contact-bar" aria-label="KPO Contacts">
-            <a
-              href="mailto:melissad@kpoarchitecture.co.uk"
-              className="kpo-contact-pill"
-              title="Email Melissa D. at melissad@kpoarchitecture.co.uk"
-            >
-              <Lucide.Mail size={14} />
-              <span>melissad@kpoarchitecture.co.uk</span>
-            </a>
-            <a
-              href="https://wa.me/447741654362"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="kpo-contact-pill"
-              title="Chat on WhatsApp +44 7741 654362"
-            >
-              <Lucide.MessageCircle size={14} />
-              <span>WhatsApp: +44 7741 654362</span>
-            </a>
-          </div>
-        </header>
+            <p className="kpo-subtitle">
+              A comprehensive record of client projects completed during the August – October 2026 KPO cycle,
+              spanning SEO web architecture, QA defect triage, and AI-powered digital media.
+            </p>
 
-        <div className="kpo-timeline">
-          {EXPERIENCES.map((exp) => (
-            <article key={exp.id} className="kpo-card reveal">
-              <div className="kpo-card-top">
-                <div className="kpo-title-block">
-                  <img
-                    src={exp.image}
-                    alt={`${exp.company} logo`}
-                    className="kpo-company-img"
-                    onError={(e) => {
-                      e.target.style.display = "none";
-                    }}
-                  />
-                  <div>
-                    <div className="kpo-company-line">
-                      <h3 className="kpo-company">{exp.company}</h3>
-                      <span className="kpo-type-badge">{exp.badge}</span>
+            <div className="kpo-contact-bar" aria-label="KPO Contacts">
+              <a
+                href="mailto:melissad@kpoarchitecture.co.uk"
+                className="kpo-contact-pill"
+                title="Email Melissa D. at melissad@kpoarchitecture.co.uk"
+              >
+                <Lucide.Mail size={14} />
+                <span>melissad@kpoarchitecture.co.uk</span>
+              </a>
+              <a
+                href="https://wa.me/447741654362"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="kpo-contact-pill"
+                title="Chat on WhatsApp +44 7741 654362"
+              >
+                <Lucide.MessageCircle size={14} />
+                <span>WhatsApp: +44 7741 654362</span>
+              </a>
+            </div>
+
+            <div className="kpo-white-glow" ref={titleGlowRef}>
+              <h2 className="kpo-title">Experience</h2>
+            </div>
+          </header>
+
+          <div className="kpo-stage-layer">
+            {/* STAGE 1: Preserved 2x2 Staggered Overview Grid */}
+            <div className={`kpo-stage-overview ${stage > 0 ? "is-receded" : ""}`}>
+              <div className="kpo-timeline">
+                {EXPERIENCES.map((exp, idx) => (
+                  <article
+                    key={exp.id}
+                    className={`kpo-card ${exp.layoutClass || ""}`}
+                    onClick={() => jumpToStage(idx + 1)}
+                    style={{ cursor: "pointer" }}
+                    title={`Scroll or click to inspect ${exp.company}`}
+                  >
+                    <div className="mac-titlebar">
+                      <div className="mac-dots" aria-hidden="true">
+                        <span className="mac-dot mac-dot--close" />
+                        <span className="mac-dot mac-dot--min" />
+                        <span className="mac-dot mac-dot--max" />
+                      </div>
+                      <div className="mac-address-bar">
+                        <Lucide.Folder size={12} />
+                        <span>~/brand/{exp.id}</span>
+                      </div>
+                      <span className="mac-window-tag">{exp.badge}</span>
                     </div>
-                    <h4 className="kpo-role">{exp.role}</h4>
-                  </div>
-                </div>
-                <time className="kpo-card-date">
-                  <Lucide.Calendar size={13} />
-                  {exp.period}
-                </time>
-              </div>
 
-              <p className="kpo-lead">{exp.lead}</p>
+                    <div className="kpo-card-body">
+                      <div className="kpo-card-top">
+                        <div className="kpo-title-block">
+                          <img
+                            src={exp.image}
+                            alt={`${exp.company} logo`}
+                            className="kpo-company-img"
+                            onError={(e) => {
+                              e.target.style.display = "none";
+                            }}
+                          />
+                          <div>
+                            <h3 className="kpo-company">{exp.company}</h3>
+                            <h4 className="kpo-role">{exp.role}</h4>
+                          </div>
+                        </div>
+                      </div>
 
-              {exp.video && (
-                <div className="kpo-video-container">
-                  <div className="kpo-video-badge">
-                    <Lucide.Sparkles size={13} />
-                    <span>{exp.videoLabel}</span>
-                  </div>
-                  <video
-                    src={exp.video}
-                    autoPlay={exp.autoPlayVideo}
-                    loop={exp.autoPlayVideo}
-                    muted={exp.autoPlayVideo}
-                    playsInline
-                    controls
-                    preload="metadata"
-                    className="kpo-video-player"
-                    title={`${exp.company} Video Presentation`}
-                  />
-                </div>
-              )}
-
-              <ul className="kpo-bullets">
-                {exp.bullets.map((b, idx) => (
-                  <li key={idx}>
-                    <Lucide.CheckCircle2 size={16} className="kpo-bullet-marker" />
-                    <span>{b}</span>
-                  </li>
+                      <p className="kpo-lead" style={{ marginTop: 0, marginBottom: 0 }}>
+                        {exp.lead}
+                      </p>
+                    </div>
+                  </article>
                 ))}
-              </ul>
-
-              <div className="kpo-skills" aria-label="Key Technologies & Competencies">
-                {exp.skills.map((skill) => (
-                  <span key={skill} className="kpo-skill-chip">{skill}</span>
-                ))}
-                {exp.profileTag && (
-                  <span className="kpo-skill-chip kpo-skill-highlight">
-                    <Lucide.AtSign size={13} />
-                    Profile: {exp.profileTag}
-                  </span>
-                )}
               </div>
+            </div>
+          </div>
 
-              {exp.hasLiveLinks && (
-                <div className="kpo-collapsible-wrapper">
-                  <div className="kpo-collapsible-card">
-                    <button
-                      type="button"
-                      className="kpo-collapsible-trigger"
-                      onClick={() => setIsListExpanded((prev) => !prev)}
-                      aria-expanded={isListExpanded}
-                      aria-controls="jdl-locations-grid"
-                    >
-                      <div className="kpo-trigger-left">
-                        {isListExpanded ? (
-                          <Lucide.FolderOpen size={20} className="kpo-folder-icon" />
-                        ) : (
-                          <Lucide.Folder size={20} className="kpo-folder-icon" />
-                        )}
-                        <div>
-                          <strong>View Live SEO Landing Pages</strong>
-                          <span className="kpo-trigger-sub">30 location pages built &amp; indexed across the UK</span>
-                        </div>
-                      </div>
-                      <div className="kpo-trigger-right">
-                        <span className="kpo-counter-badge">{JDL_LOCATIONS.length} URLs</span>
-                        <Lucide.ChevronDown
-                          size={18}
-                          className={`kpo-chevron ${isListExpanded ? "is-open" : ""}`}
-                        />
-                      </div>
-                    </button>
+          {/* Step Pill Progress Bar */}
+          <nav className="kpo-step-bar" aria-label="Experience Stages">
+            {stepLabels.map((label, idx) => (
+              <button
+                key={label}
+                type="button"
+                className={`kpo-step-pill ${stage === idx ? "is-active" : ""}`}
+                onClick={() => jumpToStage(idx)}
+              >
+                <span>0{idx + 1}</span>
+                <span>{label}</span>
+              </button>
+            ))}
+          </nav>
+        </div>
 
-                    {isListExpanded && (
-                      <div id="jdl-locations-grid" className="kpo-drawer-content">
-                        <div className="kpo-filters-row">
-                          <div className="kpo-tab-pills" role="tablist" aria-label="Location Regions">
-                            {regions.map((region) => (
-                              <button
-                                key={region}
-                                type="button"
-                                className={`kpo-tab-btn ${activeRegion === region ? "is-active" : ""}`}
-                                onClick={() => setActiveRegion(region)}
-                              >
-                                {region}
-                                {region === "All" && ` (${JDL_LOCATIONS.length})`}
-                              </button>
-                            ))}
-                          </div>
+        {/* STAGES 2–5: Individual Client Deep-Dive Browser Windows (centered in full sticky viewport) */}
+        <div className="kpo-showcase-overlay">
+          {EXPERIENCES.map((exp, idx) => {
+            const cardStage = idx + 1;
+            const offset = cardStage - stage;
+            let stateClass = "";
+            if (stage > 0) {
+              if (offset === 0) stateClass = "is-active";
+              else if (offset === 1) stateClass = "is-behind-1";
+              else if (offset === 2) stateClass = "is-behind-2";
+              else if (offset >= 3) stateClass = "is-behind-3";
+              else stateClass = "is-past";
+            }
 
-                          <div className="kpo-search-box">
-                            <Lucide.Search size={14} className="kpo-search-icon" />
-                            <input
-                              type="text"
-                              value={searchQuery}
-                              onChange={(e) => setSearchQuery(e.target.value)}
-                              placeholder="Search location..."
-                              aria-label="Filter locations"
-                            />
-                            {searchQuery && (
-                              <button
-                                type="button"
-                                className="kpo-search-clear"
-                                onClick={() => setSearchQuery("")}
-                                aria-label="Clear search"
-                              >
-                                <Lucide.X size={14} />
-                              </button>
-                            )}
-                          </div>
-                        </div>
-
-                        {filteredLocations.length > 0 ? (
-                          <div className="kpo-locations-grid">
-                            {filteredLocations.map((loc) => (
-                              <a
-                                key={loc.url}
-                                href={loc.url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="kpo-location-pill"
-                              >
-                                <div className="kpo-loc-info">
-                                  <Lucide.MapPin size={14} />
-                                  <span className="kpo-loc-name">{loc.name}</span>
-                                </div>
-                                <div className="kpo-loc-meta">
-                                  <span className="kpo-loc-region">{loc.region}</span>
-                                  <Lucide.ExternalLink size={13} />
-                                </div>
-                              </a>
-                            ))}
-                          </div>
-                        ) : (
-                          <p className="kpo-no-results">No matching locations found for "{searchQuery}".</p>
-                        )}
-
-                        <div className="kpo-drawer-footer">
-                          <span>Verified live URL directory for JDL Deliveries client deployment.</span>
-                          <span className="kpo-verified-badge">
-                            <Lucide.CheckCircle size={14} />
-                            30 Pages Validated
-                          </span>
-                        </div>
-                      </div>
-                    )}
+            return (
+              <article
+                key={`showcase-${exp.id}`}
+                className={`kpo-showcase-card ${stateClass}`}
+                aria-hidden={stage !== cardStage}
+                onClick={() => {
+                  if (stage > 0 && offset > 0) jumpToStage(cardStage);
+                }}
+              >
+                <div className="mac-titlebar">
+                  <div className="mac-dots" aria-hidden="true">
+                    <span className="mac-dot mac-dot--close" />
+                    <span className="mac-dot mac-dot--min" />
+                    <span className="mac-dot mac-dot--max" />
                   </div>
+                  <div className="mac-address-bar">
+                    <Lucide.Folder size={12} />
+                    <span>~/brand/{exp.id}</span>
+                  </div>
+                  <span className="mac-window-tag">{exp.badge}</span>
                 </div>
-              )}
 
-              <div className="kpo-card-contacts" aria-label={`Contacts for ${exp.company}`}>
-                <span className="kpo-contact-label">Contact:</span>
-                <a href={`mailto:${exp.contact.email}`} className="kpo-contact-pill">
-                  <Lucide.Mail size={13} />
-                  <span>{exp.contact.email}</span>
-                </a>
-                <a
-                  href={exp.contact.whatsappLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="kpo-contact-pill"
-                >
-                  <Lucide.MessageCircle size={13} />
-                  <span>WhatsApp: {exp.contact.whatsapp}</span>
-                </a>
-              </div>
-            </article>
-          ))}
+                <div className={`kpo-showcase-body ${!exp.video && !exp.hasLiveLinks ? "kpo-showcase-body--full" : ""}`}>
+                  <div>
+                    <div className="kpo-title-block" style={{ marginBottom: "14px" }}>
+                      <img
+                        src={exp.image}
+                        alt={`${exp.company} logo`}
+                        className="kpo-company-img"
+                      />
+                      <div>
+                        <h3 className="kpo-company">{exp.company}</h3>
+                        <h4 className="kpo-role">{exp.role} &bull; {exp.period}</h4>
+                      </div>
+                    </div>
+
+                    <p className="kpo-lead">{exp.contributionSummary}</p>
+
+                    <ul className="kpo-showcase-bullets">
+                      {exp.contributions.map((c, cIdx) => (
+                        <li key={cIdx}>
+                          <Lucide.CheckCircle2 size={16} className="kpo-bullet-marker" />
+                          <span>{c}</span>
+                        </li>
+                      ))}
+                    </ul>
+
+                    <div className="kpo-skills" style={{ borderTop: "none", paddingTop: 0 }}>
+                      {exp.skills.map((s) => (
+                        <span key={s} className="kpo-skill-chip">{s}</span>
+                      ))}
+                      {exp.profileTag && (
+                        <span className="kpo-skill-chip kpo-skill-highlight">
+                          <Lucide.AtSign size={13} />
+                          Profile: {exp.profileTag}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  {exp.video && (
+                    <video
+                      src={exp.video}
+                      data-stage={cardStage}
+                      loop
+                      muted
+                      playsInline
+                      controls
+                      preload="metadata"
+                      className="kpo-showcase-video"
+                      title={`${exp.company} Video`}
+                    />
+                  )}
+
+                  {exp.hasLiveLinks && (
+                    <div className="kpo-glass-scroll" style={{ maxHeight: "340px", overflowY: "auto", paddingRight: "8px" }}>
+                      <div className="kpo-filters-row" style={{ marginBottom: "12px" }}>
+                        <div className="kpo-tab-pills">
+                          {regions.map((region) => (
+                            <button
+                              key={region}
+                              type="button"
+                              className={`kpo-tab-btn ${activeRegion === region ? "is-active" : ""}`}
+                              onClick={() => setActiveRegion(region)}
+                            >
+                              {region}
+                            </button>
+                          ))}
+                        </div>
+                        <div className="kpo-search-box">
+                          <Lucide.Search size={13} className="kpo-search-icon" />
+                          <input
+                            type="text"
+                            value={searchQuery}
+                            onChange={(e) => setSearchQuery(e.target.value)}
+                            placeholder="Filter 30 URLs..."
+                            aria-label="Filter locations"
+                            style={{ minWidth: "160px" }}
+                          />
+                        </div>
+                      </div>
+
+                      <div className="kpo-locations-grid" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(165px, 1fr))" }}>
+                        {filteredLocations.map((loc) => (
+                          <a
+                            key={loc.url}
+                            href={loc.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="kpo-location-pill"
+                          >
+                            <div className="kpo-loc-info">
+                              <Lucide.MapPin size={13} />
+                              <span className="kpo-loc-name">{loc.name}</span>
+                            </div>
+                            <Lucide.ExternalLink size={12} />
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>
   );
 }
 
-/* 3. PERSONAL PROJECTS — Claymorphism */
+/* 3. PROJECTS — 3D Pastel Clay Folders */
 function PersonalProjectsSection() {
+  const [openFolder, setOpenFolder] = React.useState(null); // "academic" | "experiments" | null
+
+  React.useEffect(() => {
+    function onKey(e) {
+      if (e.key === "Escape") setOpenFolder(null);
+    }
+    if (openFolder) {
+      window.addEventListener("keydown", onKey);
+      return () => window.removeEventListener("keydown", onKey);
+    }
+  }, [openFolder]);
+
   return (
-    <section className="clay-section" id="projects" aria-label="Personal Projects">
+    <section className="clay-section" id="projects" aria-label="Projects">
+      <div className="clay-cloud clay-cloud--1" aria-hidden="true" />
+      <div className="clay-cloud clay-cloud--2" aria-hidden="true" />
+      <div className="clay-cloud clay-cloud--3" aria-hidden="true" />
+
       <div className="clay-container">
-        <header className="clay-header reveal">
-          <span className="clay-kicker">
-            <Lucide.FolderGit2 size={14} />
-            Personal Projects
-          </span>
-          <h2 className="clay-title">Personal Projects</h2>
-          <p className="clay-subtitle">
-            Independent academic and experimental builds crafted with soft, tactile interfaces and AI workflows.
-          </p>
-        </header>
-
-        <div className="clay-card reveal">
-          <div>
-            <div className="clay-badge-row">
-              <span className="clay-tag">Academic Project</span>
-              <span className="clay-tag">AI Detection</span>
-            </div>
-            <h3 className="clay-project-name">BioScan</h3>
-            <p className="clay-desc">
-              BioScan is a web application designed to detect different types of biomedical waste.
-              This website has not been evaluated by experts or professionals and is intended solely
-              for academic purposes.
-            </p>
-
-            <ul className="clay-list">
-              {CONSOLE_POINTS.map((p) => (
-                <li key={p}>
-                  <Lucide.CheckCircle2 size={18} className="clay-list-icon" />
-                  <span>{p}</span>
-                </li>
-              ))}
-            </ul>
-
-            <a
-              className="clay-btn"
-              href="https://bio-scan-pigh.vercel.app/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span>Open BioScan</span>
-              <Lucide.ExternalLink size={16} />
-            </a>
+        <div className="clay-stage-wrap">
+          {/* Tall 3D Purple "PROJECTS" Backdrop behind the folders */}
+          <div className="clay-title-backdrop" aria-hidden="true">
+            <h2 className="clay-title">PROJECTS</h2>
           </div>
 
-          <div className="clay-visual">
-            <img
-              src="./Image/BioScan.png"
-              alt="BioScan dashboard preview"
-              className="clay-image"
-            />
+          {/* 3D Perspective Pastel Folder Stack (2 Folders Only) */}
+          <div className="clay-folder-stage reveal">
+          {/* Back Folder (Pastel Mint) */}
+          <div
+            className="clay-folder-3d clay-folder-3d--back clay-folder--mint"
+            onClick={() => setOpenFolder("experiments")}
+            role="button"
+            tabIndex={0}
+            onKeyDown={(e) => e.key === "Enter" && setOpenFolder("experiments")}
+          >
+            <div className="clay-folder-tab" />
+            <div className="clay-folder-sheet" />
+            <div className="clay-folder-body">
+              <div className="clay-folder-left">
+                <div className="clay-folder-icon-box">
+                  <Lucide.Layers size={26} />
+                </div>
+                <div>
+                  <h3 className="clay-folder-title">Web &amp; UI Systems</h3>
+                  <p className="clay-folder-sub">Interactive frontend prototypes &amp; scheduling tools</p>
+                </div>
+              </div>
+              <span className="clay-folder-pill">Open Folder</span>
+            </div>
+          </div>
+
+          {/* Front Folder (Pastel Lavender) */}
+          <div
+            className="clay-folder-3d clay-folder-3d--front clay-folder--lavender"
+            onClick={() => setOpenFolder("academic")}
+            role="button"
+            tabIndex={0}
+            onKeyDown={(e) => e.key === "Enter" && setOpenFolder("academic")}
+          >
+            <div className="clay-folder-tab" />
+            <div className="clay-folder-sheet" />
+            <div className="clay-folder-body">
+              <div className="clay-folder-left">
+                <div className="clay-folder-icon-box">
+                  <Lucide.FolderOpen size={26} />
+                </div>
+                <div>
+                  <h3 className="clay-folder-title">Academic Builds</h3>
+                  <p className="clay-folder-sub">AI detection &amp; computer science capstone archive</p>
+                </div>
+              </div>
+              <span className="clay-folder-pill">1 Project</span>
+            </div>
           </div>
         </div>
+        </div>
       </div>
+
+      {/* Opened Folder Modal (BioScan stays hidden until folder is clicked) */}
+      {openFolder && (
+        <div
+          className="clay-modal-backdrop"
+          onClick={() => setOpenFolder(null)}
+          role="dialog"
+          aria-modal="true"
+        >
+          <div className="clay-modal-card" onClick={(e) => e.stopPropagation()}>
+            <div className="clay-modal-top">
+              <span className="clay-tag">
+                {openFolder === "academic" ? "Academic Builds" : "Web & UI Systems"}
+              </span>
+              <button
+                type="button"
+                className="clay-close-btn"
+                onClick={() => setOpenFolder(null)}
+                aria-label="Close folder"
+              >
+                <Lucide.X size={18} />
+              </button>
+            </div>
+
+            {openFolder === "academic" ? (
+              <div style={{ display: "grid", gridTemplateColumns: "1.05fr 0.95fr", gap: "28px", alignItems: "center" }}>
+                <div>
+                  <h3 className="clay-project-name">BioScan</h3>
+                  <p className="clay-desc">
+                    BioScan is a web application designed to detect different types of biomedical waste.
+                    This website has not been evaluated by experts or professionals and is intended solely
+                    for academic purposes.
+                  </p>
+
+                  <ul className="clay-list">
+                    {CONSOLE_POINTS.map((p) => (
+                      <li key={p}>
+                        <Lucide.CheckCircle2 size={18} className="clay-list-icon" />
+                        <span>{p}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <a
+                    className="clay-btn"
+                    href="https://bio-scan-pigh.vercel.app/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span>Open BioScan</span>
+                    <Lucide.ExternalLink size={16} />
+                  </a>
+                </div>
+
+                <div className="clay-visual">
+                  <img
+                    src="./Image/BioScan.png"
+                    alt="BioScan dashboard preview"
+                    className="clay-image"
+                  />
+                </div>
+              </div>
+            ) : (
+              <div style={{ display: "grid", gridTemplateColumns: "1.05fr 0.95fr", gap: "28px", alignItems: "center" }}>
+                <div>
+                  <h3 className="clay-project-name">Course Scheduling UI</h3>
+                  <p className="clay-desc">
+                    A responsive academic course scheduling and timetable interface focused on clean visual
+                    hierarchy, conflict-free planning, and intuitive student workflows.
+                  </p>
+                </div>
+                <div className="clay-visual">
+                  <img
+                    src="./Image/coursesched.png"
+                    alt="Course scheduling interface"
+                    className="clay-image"
+                  />
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
     </section>
   );
 }
