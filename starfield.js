@@ -15,6 +15,7 @@
     let height = 0;
     let stars = [];
     let shootingStars = [];
+    const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let isVisible = true;
     let rafId = null;
     let lastFrame = 0;
@@ -22,11 +23,23 @@
     const STAR_DENSITY = 0.00007; // crisp, lightweight density
     const SHOOTING_CHANCE = 0.025;
 
+    function drawStaticStars() {
+      ctx.clearRect(0, 0, width, height);
+      for (let i = 0; i < stars.length; i++) {
+        const s = stars[i];
+        ctx.fillStyle = `rgba(255, 255, 255, ${s.baseAlpha.toFixed(2)})`;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
     function resize() {
       const parent = canvas.parentElement;
       width = canvas.width = parent ? parent.clientWidth : window.innerWidth;
       height = canvas.height = parent ? parent.clientHeight : window.innerHeight;
       seedStars();
+      if (reducedMotion) drawStaticStars();
     }
 
     function seedStars() {
@@ -116,7 +129,7 @@
     }
 
     // Pause canvas animation when Work Experience section is off-screen (zero lag!)
-    if ("IntersectionObserver" in window) {
+    if (!reducedMotion && "IntersectionObserver" in window) {
       const obs = new IntersectionObserver(
         (entries) => {
           isVisible = entries[0].isIntersecting;
@@ -131,7 +144,9 @@
 
     window.addEventListener("resize", resize, { passive: true });
     resize();
-    rafId = requestAnimationFrame(draw);
+    if (!reducedMotion) {
+      rafId = requestAnimationFrame(draw);
+    }
   }
 
   if (document.readyState === "loading") {

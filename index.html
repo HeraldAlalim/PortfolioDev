@@ -1,29 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Herald Vann D. Alalim | Portfolio</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Herald Vann D. Alalim | Portfolio</title>
+    <link rel="icon" href="data:," />
 
-<!-- Fonts: Space Grotesk, Inter, and JetBrains Mono -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:ital,wght@0,400;0,500;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+    <!-- Fonts: Josefin Sans, DM Sans, Inter, and JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Chicle&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Josefin+Sans:wght@500;600;700&family=Montserrat:wght@900&family=Pacifico&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Ranchers&family=Roboto:wght@500;700&family=Space+Grotesk:ital,wght@0,400;0,500;0,700;1,400;1,600;1,700&display=swap"
+        rel="stylesheet" />
 
-<link rel="stylesheet" href="style.css?v=20261204-6" />
+    <script>
+        if ("scrollRestoration" in window.history) {
+            window.history.scrollRestoration = "manual";
+        }
+        if (window.location.hash && window.location.hash !== "#home") {
+            window.history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+        window.scrollTo(0, 0);
+    </script>
+    <link rel="stylesheet" href="style.css?v=20261210-29" />
 </head>
+
 <body>
 
-<div id="root"></div>
+    <div id="root"></div>
 
-<!-- React 18 + ReactDOM (CDN, production builds) -->
-<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
-<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
-<!-- Babel standalone lets us write JSX directly in app.jsx without a build step -->
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <!-- React 18 + ReactDOM (CDN, production builds) -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <!-- Babel standalone lets us write JSX directly in app.jsx without a build step -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
-<script src="starfield.js?v=20261204-6"></script>
-<script type="text/babel" src="app.jsx?v=20261204-6"></script>
+    <script src="starfield.js?v=20261210-29"></script>
+    <script type="text/babel" src="app.jsx?v=20261210-29"></script>
 
 </body>
+
 </html>
