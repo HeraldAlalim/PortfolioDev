@@ -1076,7 +1076,7 @@ function HomeHero() {
         <div className="hero-ed-quick-pill" aria-label="Profile and Resume Links">
           <a
             className="hero-ed-pill-link hero-ed-pill-link--primary"
-            href="./resume.pdf"
+            href="./resume.pdf?v=20261226-2"
             target="_blank"
             rel="noreferrer"
           >
