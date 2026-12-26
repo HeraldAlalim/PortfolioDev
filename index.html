@@ -3,7 +3,8 @@
 
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f5f0" />
     <title>Herald Vann D. Alalim | Portfolio</title>
     <link rel="icon" href="data:," />
 
@@ -11,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Chicle&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Josefin+Sans:wght@500;600;700&family=Montserrat:wght@900&family=Pacifico&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Ranchers&family=Roboto:wght@500;700&family=Space+Grotesk:ital,wght@0,400;0,500;0,700;1,400;1,600;1,700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Chicle&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&family=Josefin+Sans:wght@500;600;700&family=Montserrat:wght@900&family=Pacifico&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Ranchers&family=Roboto:wght@500;700&family=Space+Grotesk:ital,wght@0,400;0,500;0,700;1,400;1,600;1,700&display=swap"
         rel="stylesheet" />
 
     <script>
@@ -23,21 +24,57 @@
         }
         window.scrollTo(0, 0);
     </script>
-    <link rel="stylesheet" href="style.css?v=20261210-29" />
+    <link rel="stylesheet" href="style.css?v=20261226-61" />
 </head>
 
 <body>
+
+    <!-- Swiss Editorial Launch Preloader (Instant Frame-0 Render) -->
+    <div
+        id="launch-preloader"
+        class="launch-preloader"
+        role="status"
+        aria-live="polite"
+        aria-label="Loading portfolio"
+    >
+        <div class="launch-preloader-inner">
+            <div class="launch-preloader-brand">
+                <svg class="launch-preloader-mark" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+                    <path d="M14 2L26 22H19.8L14 12.2L8.2 22H2L14 2Z" fill="currentColor" />
+                </svg>
+                <span class="launch-preloader-name">HERALD ALALIM</span>
+            </div>
+
+            <div class="launch-preloader-track">
+                <progress
+                    id="launch-preloader-progress"
+                    class="launch-preloader-progress"
+                    max="100"
+                    value="0"
+                    aria-label="Loading progress"
+                ></progress>
+                <div class="launch-preloader-fill" id="launch-preloader-fill" aria-hidden="true"></div>
+            </div>
+
+            <div class="launch-preloader-meta">
+                <span class="launch-preloader-label">PORTFOLIO &middot; 2026</span>
+                <span class="launch-preloader-pct" id="launch-preloader-pct">00%</span>
+            </div>
+        </div>
+    </div>
 
     <div id="root"></div>
 
     <!-- React 18 + ReactDOM (CDN, production builds) -->
     <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
     <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <!-- GSAP + ScrollTrigger for silky scrub: 0.8 Certifications scroll choreography -->
+    <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js" crossorigin></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js" crossorigin></script>
     <!-- Babel standalone lets us write JSX directly in app.jsx without a build step -->
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
-    <script src="starfield.js?v=20261210-29"></script>
-    <script type="text/babel" src="app.jsx?v=20261210-29"></script>
+    <script type="text/babel" src="app.jsx?v=20261226-61"></script>
 
 </body>
 

@@ -99,6 +99,23 @@ const Lucide = {
       <path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
     </svg>
   ),
+  ArrowUpRight: ({ size = 18, strokeWidth = 2, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M7 7h10v10" />
+      <path d="M7 17 17 7" />
+    </svg>
+  ),
+  Copy: ({ size = 16, strokeWidth = 2, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+    </svg>
+  ),
+  Check: ({ size = 16, strokeWidth = 2.4, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M20 6 9 17l-5-5" />
+    </svg>
+  ),
   Search: ({ size = 18, className = "" }) => (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
       <circle cx="11" cy="11" r="8" />
@@ -131,6 +148,60 @@ const Lucide = {
       <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
       <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
       <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+    </svg>
+  ),
+  ArrowRight: ({ size = 16, strokeWidth = 2.25, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M5 12h14" />
+      <path d="m12 5 7 7-7 7" />
+    </svg>
+  ),
+  Sun: ({ size = 20, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+    </svg>
+  ),
+  CloudSun: ({ size = 20, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M12 2v2M4.93 4.93l1.41 1.41M20 12h2m-2.93-7.07-1.41 1.41m-1.71 2.77a4 4 0 0 0-5.47-1.26" />
+      <path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z" />
+    </svg>
+  ),
+  Cloud: ({ size = 20, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+    </svg>
+  ),
+  CloudRain: ({ size = 20, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" />
+      <path d="M16 14v6M8 14v6M12 16v6" />
+    </svg>
+  ),
+  CloudLightning: ({ size = 20, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 .5 8.973" />
+      <path d="m13 12-3 5h4l-3 5" />
+    </svg>
+  ),
+  Clock: ({ size = 16, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <circle cx="12" cy="12" r="10" />
+      <polyline points="12 6 12 12 16 14" />
+    </svg>
+  ),
+  Wind: ({ size = 15, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2" />
+      <path d="M9.6 4.6A2 2 0 1 1 11 8H2" />
+      <path d="M12.6 19.4A2 2 0 1 0 14 16H2" />
+    </svg>
+  ),
+  Droplets: ({ size = 15, className = "" }) => (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z" />
+      <path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" />
     </svg>
   ),
 };
@@ -391,6 +462,19 @@ const CERTIFICATIONS = [
     url: "https://coursera.org/verify/JPDVLAT7EM9S",
     verifyLabel: "Verify on Coursera",
   },
+  {
+    title: "Virtual Internship Certificate of Completion",
+    issuer: "KPO Architecture",
+    date: "Nov 5, 2026",
+    category: "Internship",
+    kind: "certificate",
+    badge: "./Image/certificates/internship certification.jpg",
+    alt: "KPO Architecture Certificate of Completion for 480-hour Virtual Internship Programme",
+    description:
+      "Awarded for completing 480 hours of the International Online / Virtual Internship Programme from 03 August 2026 to 28 October 2026, issued in Folkestone, Kent, UK.",
+    url: "https://www.kpoarchitecture.co.uk",
+    verifyLabel: "Visit KPO Architecture",
+  },
 ];
 
 const JDL_LOCATIONS = [
@@ -532,6 +616,108 @@ const EXPERIENCES = [
 /* Immersive Scroll Hooks (Zero Lag)                                      */
 /* ---------------------------------------------------------------------- */
 
+function clamp01(v) {
+  return v < 0 ? 0 : v > 1 ? 1 : v;
+}
+
+function easeOutCubic(t) {
+  const inv = 1 - t;
+  return 1 - inv * inv * inv;
+}
+
+function useSectionScrollMotion() {
+  React.useEffect(() => {
+    const ids = ["experience", "projects", "tools"];
+    const reducedMotion =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const setSettled = () => {
+      ids.forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.style.setProperty("--exp-p", "1");
+        el.style.setProperty("--exp-letters", "1");
+        el.style.setProperty("--exp-browser", "1");
+        el.style.setProperty("--exp-shift", "0");
+        el.style.setProperty("--proj-p", "1");
+        el.style.setProperty("--proj-shift", "0");
+        el.style.setProperty("--tools-p", "1");
+        el.style.setProperty("--tools-shift", "0");
+      });
+    };
+
+    if (reducedMotion) {
+      setSettled();
+      return;
+    }
+
+    let rafId = null;
+
+    const updateSections = () => {
+      rafId = null;
+      const vh = window.innerHeight || 900;
+      const doc = document.documentElement;
+      const maxScroll = Math.max(0, doc.scrollHeight - vh);
+      const nearBottom =
+        maxScroll > 0 ? clamp01((window.scrollY - (maxScroll - 140)) / 140) : 0;
+
+      const startY = vh * 0.94;
+      const endY = vh * 0.28;
+      const span = Math.max(240, startY - endY);
+
+      const computeShift = (rect) =>
+        Math.max(-1, Math.min(1, (vh * 0.36 - rect.top) / (vh * 0.8)));
+
+      const expEl = document.getElementById("experience");
+      if (expEl) {
+        const rect = expEl.getBoundingClientRect();
+        const rawP = clamp01((startY - rect.top) / span);
+        const expP = easeOutCubic(rawP);
+        const lettersP = clamp01(rawP * 1.15);
+        const browserP = easeOutCubic(clamp01((rawP - 0.06) / 0.88));
+        expEl.style.setProperty("--exp-p", expP.toFixed(4));
+        expEl.style.setProperty("--exp-letters", lettersP.toFixed(4));
+        expEl.style.setProperty("--exp-browser", browserP.toFixed(4));
+        expEl.style.setProperty("--exp-shift", computeShift(rect).toFixed(4));
+      }
+
+      const projEl = document.getElementById("projects");
+      if (projEl) {
+        const rect = projEl.getBoundingClientRect();
+        const rawP = clamp01((startY - rect.top) / span);
+        const projP = easeOutCubic(rawP);
+        projEl.style.setProperty("--proj-p", projP.toFixed(4));
+        projEl.style.setProperty("--proj-shift", computeShift(rect).toFixed(4));
+      }
+
+      const toolsEl = document.getElementById("tools");
+      if (toolsEl) {
+        const rect = toolsEl.getBoundingClientRect();
+        const rawP = Math.max(clamp01((startY - rect.top) / span), nearBottom);
+        const toolsP = easeOutCubic(rawP);
+        const shift = computeShift(rect) * (1 - nearBottom * 0.5);
+        toolsEl.style.setProperty("--tools-p", toolsP.toFixed(4));
+        toolsEl.style.setProperty("--tools-shift", shift.toFixed(4));
+      }
+    };
+
+    const schedule = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(updateSections);
+      }
+    };
+
+    updateSections();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+    };
+  }, []);
+}
+
 function useScrollProgress() {
   const barRef = React.useRef(null);
 
@@ -615,6 +801,9 @@ function useScrollReveal() {
 
 function Navbar() {
   const [activeId, setActiveId] = React.useState("home");
+  const [lensStyle, setLensStyle] = React.useState({ opacity: 0, width: 0, transform: "translate3d(0,0,0)" });
+  const navRef = React.useRef(null);
+  const linkRefs = React.useRef({});
 
   const navItems = [
     { id: "home", label: "Home", Icon: Lucide.Home },
@@ -644,16 +833,45 @@ function Navbar() {
     return () => window.removeEventListener("scroll", updateActive);
   }, []);
 
-  const isOverDark = activeId === "experience" || activeId === "projects";
+  React.useEffect(() => {
+    const syncLens = () => {
+      const activeEl = linkRefs.current[activeId];
+      if (!activeEl) return;
+      setLensStyle({
+        opacity: 1,
+        width: `${activeEl.offsetWidth}px`,
+        transform: `translate3d(${activeEl.offsetLeft}px, 0, 0)`,
+      });
+    };
+
+    syncLens();
+    const tId = window.setTimeout(syncLens, 140);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(syncLens).catch(() => {});
+    }
+    window.addEventListener("resize", syncLens, { passive: true });
+    window.addEventListener("orientationchange", syncLens, { passive: true });
+    return () => {
+      window.clearTimeout(tId);
+      window.removeEventListener("resize", syncLens);
+      window.removeEventListener("orientationchange", syncLens);
+    };
+  }, [activeId]);
 
   return (
-    <header className={`navbar liquid-glass-nav ${isOverDark ? "is-over-dark" : "is-over-light"}`}>
-      <nav aria-label="Primary" className="nav-links">
+    <header className="navbar liquid-glass-nav is-over-light">
+      <div className="liquid-glass-sheen" aria-hidden="true" />
+      <nav aria-label="Primary" className="nav-links" ref={navRef}>
+        <span className="nav-active-lens" aria-hidden="true" style={lensStyle} />
         {navItems.map(({ id, label, Icon }) => (
           <a
             key={id}
+            ref={(el) => {
+              linkRefs.current[id] = el;
+            }}
             href={`#${id}`}
             className={activeId === id ? "is-active" : ""}
+            aria-current={activeId === id ? "page" : undefined}
             onClick={(e) => {
               e.preventDefault();
               setActiveId(id);
@@ -665,7 +883,7 @@ function Navbar() {
               }
             }}
           >
-            <Icon size={17} />
+            <Icon size={16} />
             <span>{label}</span>
           </a>
         ))}
@@ -674,146 +892,458 @@ function Navbar() {
   );
 }
 
-/* 1. HOME — Retro Orange Poster Hero (Exact 16:9 Artboard Spacing + Texture Front) */
+/* 1. HOME — Editorial Studio Hero (Off-White Canvas, Orange & Green Accents) */
+function formatManilaHeroClock(dateObj) {
+  try {
+    const tz = "Asia/Manila";
+    const weekday = new Intl.DateTimeFormat("en-US", {
+      timeZone: tz,
+      weekday: "long",
+    }).format(dateObj);
+    const timeParts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: tz,
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false,
+    }).formatToParts(dateObj);
+    const hh = timeParts.find((p) => p.type === "hour")?.value || "00";
+    const mm = timeParts.find((p) => p.type === "minute")?.value || "00";
+    const dayNum = new Intl.DateTimeFormat("en-GB", {
+      timeZone: tz,
+      day: "numeric",
+    }).format(dateObj);
+    const monthName = new Intl.DateTimeFormat("en-GB", {
+      timeZone: tz,
+      month: "long",
+    }).format(dateObj);
+    const yearNum = new Intl.DateTimeFormat("en-GB", {
+      timeZone: tz,
+      year: "numeric",
+    }).format(dateObj);
+    return {
+      weekday,
+      stamp: `${hh}:${mm} PHT — ${dayNum} ${monthName} ${yearNum}`,
+    };
+  } catch (_) {
+    return {
+      weekday: "Davao City, PH",
+      stamp: "PHT — 2026 Portfolio",
+    };
+  }
+}
+
 function HomeHero() {
-  const tickerItems = ["MEET", "PLAN", "DESIGN", "BUILD", "TEST", "DEBUG", "DEPLOY", "MAINTAIN"];
-  const renderTickerHalf = (keyPrefix) => (
-    <span className="poster-marquee-half" key={keyPrefix}>
-      {[0, 1].map((rep) => (
-        <span className="poster-marquee-unit" key={`${keyPrefix}-${rep}`}>
-          {tickerItems.map((word, idx) => (
-            <span className="poster-marquee-item" key={`${keyPrefix}-${rep}-${idx}`}>
-              <span className="poster-marquee-dot">&bull;</span>
-              <span className="poster-marquee-word">{word}</span>
-              <span className="poster-marquee-dot">&bull;</span>
-            </span>
-          ))}
-        </span>
-      ))}
-    </span>
-  );
+  const [clock, setClock] = React.useState(() => formatManilaHeroClock(new Date()));
+  const [contactOpen, setContactOpen] = React.useState(false);
+  const [copiedField, setCopiedField] = React.useState(null);
+  const sectionRef = React.useRef(null);
+  const leftRef = React.useRef(null);
+  const rightRef = React.useRef(null);
+  const portraitRef = React.useRef(null);
+  const nameplateRef = React.useRef(null);
+  const ghostRef = React.useRef(null);
+
+  React.useEffect(() => {
+    const updateClock = () => setClock(formatManilaHeroClock(new Date()));
+    const timer = window.setInterval(updateClock, 30000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  React.useEffect(() => {
+    if (!contactOpen) return;
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") setContactOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [contactOpen]);
+
+  const handleCopy = (field, value) => {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).catch(() => {});
+    }
+    setCopiedField(field);
+    window.setTimeout(() => {
+      setCopiedField((prev) => (prev === field ? null : prev));
+    }, 1800);
+  };
+
+  React.useEffect(() => {
+    const sectionEl = sectionRef.current;
+    if (!sectionEl) return;
+
+    const reducedMotion =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const resetMotion = () => {
+      sectionEl.dataset.homeProgress = "0.0000";
+      [leftRef.current, rightRef.current, portraitRef.current, nameplateRef.current, ghostRef.current].forEach((el) => {
+        if (!el) return;
+        el.style.transform = "";
+        el.style.opacity = "";
+      });
+    };
+
+    if (reducedMotion) {
+      resetMotion();
+      return;
+    }
+
+    let rafId = null;
+
+    const update = () => {
+      rafId = null;
+      const rect = sectionEl.getBoundingClientRect();
+      const vh = window.innerHeight || 900;
+      const isMobile = window.innerWidth <= 768;
+      const travel = Math.max(vh * 0.85, rect.height * 0.72, 1);
+      const p = clamp01(-rect.top / travel);
+      sectionEl.dataset.homeProgress = p.toFixed(4);
+
+      if (isMobile) {
+        if (leftRef.current) {
+          leftRef.current.style.transform = `translate3d(0, ${(-14 * p).toFixed(2)}px, 0)`;
+          leftRef.current.style.opacity = (1 - 0.18 * p).toFixed(3);
+        }
+        if (rightRef.current) {
+          rightRef.current.style.transform = `translate3d(0, ${(-10 * p).toFixed(2)}px, 0)`;
+          rightRef.current.style.opacity = (1 - 0.16 * p).toFixed(3);
+        }
+        if (portraitRef.current) {
+          portraitRef.current.style.transform = `translate3d(-50%, ${(-12 * p).toFixed(2)}px, 0)`;
+        }
+        if (nameplateRef.current) {
+          nameplateRef.current.style.transform = `translate3d(-50%, ${(-20 * p).toFixed(2)}px, 0)`;
+        }
+        if (ghostRef.current) {
+          ghostRef.current.style.transform = `translate3d(${(-18 * p).toFixed(2)}px, 0, 0)`;
+        }
+        return;
+      }
+
+      if (leftRef.current) {
+        leftRef.current.style.transform = `translate3d(${(-42 * p).toFixed(2)}px, ${(-28 * p).toFixed(2)}px, 0)`;
+        leftRef.current.style.opacity = (1 - 0.42 * p).toFixed(3);
+      }
+      if (rightRef.current) {
+        rightRef.current.style.transform = `translate3d(${(42 * p).toFixed(2)}px, ${(-24 * p).toFixed(2)}px, 0)`;
+        rightRef.current.style.opacity = (1 - 0.42 * p).toFixed(3);
+      }
+      if (portraitRef.current) {
+        const scale = 1 + 0.04 * p;
+        portraitRef.current.style.transform = `translate3d(-50%, ${(-26 * p).toFixed(2)}px, 0) scale(${scale.toFixed(4)})`;
+      }
+      if (nameplateRef.current) {
+        nameplateRef.current.style.transform = `translate3d(-50%, ${(-56 * p).toFixed(2)}px, 0)`;
+        nameplateRef.current.style.opacity = (1 - 0.32 * p).toFixed(3);
+      }
+      if (ghostRef.current) {
+        ghostRef.current.style.transform = `translate3d(${(-64 * p).toFixed(2)}px, ${(-18 * p).toFixed(2)}px, 0)`;
+      }
+    };
+
+    const schedule = () => {
+      if (rafId === null) rafId = window.requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
+
+    return () => {
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+    };
+  }, []);
 
   return (
-    <section className="home-section poster-home" id="home" aria-label="Home">
-      {/* Main Poster Artboard (locked 16:9 Canva proportions) */}
-      <div className="poster-stage">
-        {/* Top Ticker (Left to Right) & Bottom Ticker (Right to Left) */}
-        <div className="poster-marquee poster-marquee--top" aria-hidden="true">
-          <div className="poster-marquee-track poster-marquee-track--ltr">
-            {renderTickerHalf("top-a")}
-            {renderTickerHalf("top-b")}
-          </div>
+    <section
+      ref={sectionRef}
+      className="home-section editorial-home"
+      id="home"
+      aria-label="Home"
+    >
+      <div className="hero-ed-backdrop" aria-hidden="true" />
+
+      {/* Restrained Perimeter Watermark (Positioned Strictly Over Open Upper-Right Space) */}
+      <div className="hero-ed-ghost-right" ref={ghostRef} aria-hidden="true">
+        <span className="hero-ed-ghost-word">DESIGN</span>
+      </div>
+
+      {/* Top Row: Left Quick Profile Pill + Right Live PHT Date & Contact CTA */}
+      <div className="hero-ed-topbar">
+        <div className="hero-ed-quick-pill" aria-label="Profile and Resume Links">
+          <a
+            className="hero-ed-pill-link hero-ed-pill-link--primary"
+            href="./resume.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Resume
+          </a>
+          <a
+            className="hero-ed-pill-link"
+            href="https://www.linkedin.com/in/herald-vann-alalim-417b26298/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn
+          </a>
+          <a
+            className="hero-ed-pill-link"
+            href="https://www.credly.com/users/herald-alalim"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Credly
+          </a>
         </div>
-        <div className="poster-marquee poster-marquee--bottom" aria-hidden="true">
-          <div className="poster-marquee-track poster-marquee-track--rtl">
-            {renderTickerHalf("bot-a")}
-            {renderTickerHalf("bot-b")}
+
+        <div className="hero-ed-top-right">
+          <div className="hero-ed-clock" aria-label="Current Philippine Standard Time">
+            <span className="hero-ed-clock-day">{clock.weekday}</span>
+            <span className="hero-ed-clock-stamp">{clock.stamp}</span>
           </div>
+
+          <button
+            type="button"
+            className="hero-ed-contact-btn"
+            onClick={() => setContactOpen(true)}
+            aria-haspopup="dialog"
+            aria-expanded={contactOpen}
+          >
+            <span>Contact Me</span>
+            <Lucide.ArrowUpRight size={16} strokeWidth={2.2} />
+          </button>
         </div>
+      </div>
 
-        {/* READY TO SVG */}
+      {/* Centered Studio Portrait with Quiet Gestalt Framing Circle & Nameplate */}
+      <div className="hero-ed-portrait-layer">
+        <div className="hero-ed-portrait-halo" aria-hidden="true" />
         <img
-          src="./Image/design/readytext.svg"
-          alt="READY TO"
-          className="poster-ready-svg"
-        />
-
-        {/* Airplane + Curlicue Trail SVG */}
-        <img
-          src="./Image/design/airplane.svg"
-          alt=""
-          className="poster-airplane-svg"
-          aria-hidden="true"
-        />
-
-        {/* Bottom-Left Red Shape (behind BUILD and behind Profile) */}
-        <img
-          src="./Image/design/redshape.svg"
-          alt=""
-          className="poster-redshape-svg"
-          aria-hidden="true"
-        />
-
-        {/* BUILD IDEAS SVG (sits in front of redshape right edge) */}
-        <img
-          src="./Image/design/buildtext.svg"
-          alt="BUILD IDEAS"
-          className="poster-build-svg"
-        />
-
-        {/* Herald Cutout Profile (sits in front of redshape and READY TO) */}
-        <img
+          ref={portraitRef}
           src="./Image/profile/profileNobackground.svg"
           alt="Herald Vann D. Alalim"
-          className="poster-profile-img"
+          className="hero-ed-portrait-img"
+          decoding="async"
         />
 
-        {/* Greeting + Bio Paragraph + Green Links Block */}
-        <div className="poster-copy-block">
-          <div className="poster-greeting">
-            <span className="poster-greeting-hi">Hi, I&rsquo;m </span>
-            <span className="poster-greeting-name">Herald</span>
+        <div
+          ref={nameplateRef}
+          className="hero-ed-nameplate"
+          aria-label="Herald Alalim"
+        >
+          <div className="hero-ed-brand">
+            <svg
+              className="hero-ed-mark"
+              viewBox="0 0 28 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M14 2L26 22H19.8L14 12.2L8.2 22H2L14 2Z"
+                fill="currentColor"
+              />
+            </svg>
+            <span className="hero-ed-brand-text">HERALD ALALIM</span>
+          </div>
+          <span className="hero-ed-brand-lines" aria-hidden="true">
+            <span />
+            <span />
+          </span>
+        </div>
+      </div>
+
+      {/* Main Left & Right Swiss Editorial Grid */}
+      <div className="hero-ed-grid">
+        {/* Left Column: Ready To Build Big Ideas, Greeting & Bio, Distinct Projects CTA */}
+        <div className="hero-ed-left" ref={leftRef}>
+          <div className="hero-ed-left-main">
+            <h1 className="hero-ed-headline">
+              <span className="hero-ed-line1">
+                <span>READY TO</span>
+              </span>
+              <span className="hero-ed-line2">BUILD BIG</span>
+              <span className="hero-ed-line3">IDEAS.</span>
+            </h1>
+
+            <div className="hero-ed-about">
+              <div className="hero-ed-about-kicker">
+                <span className="hero-ed-dot" aria-hidden="true" />
+                <span>(ABOUT)</span>
+                <span className="hero-ed-hi">
+                  Hi, I&rsquo;m <strong>Herald</strong>
+                </span>
+              </div>
+              <p className="hero-ed-about-copy">
+                I&rsquo;m a graduating Computer Science student and AWS Certified AI
+                Practitioner with a passion for front-end development and UI/UX
+                design. I love bringing machine learning concepts together with
+                clean design to build web apps that are fast, responsive, and easy
+                to use.
+              </p>
+            </div>
           </div>
 
-          <p className="poster-bio">
-            I&rsquo;m a graduating Computer Science student and AWS Certified AI{" "}
-            <br />
-            Practitioner with a passion for front-end development and UI/UX design.{" "}
-            <br />
-            I love bringing machine learning concepts together with clean design to{" "}
-            <br />
-            build web apps that are fast, responsive, and easy to use.
-          </p>
+          <div className="hero-ed-cta-row">
+            <a
+              className="hero-ed-primary-btn"
+              href="#projects"
+              onClick={(e) => {
+                e.preventDefault();
+                const target = document.getElementById("projects");
+                if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
+            >
+              <span>Explore Projects</span>
+              <Lucide.ArrowUpRight size={16} strokeWidth={2.2} />
+            </a>
+          </div>
+        </div>
 
-          {/* Green Social & Email Links (No Email Icon) */}
-          <div className="poster-links" aria-label="Social and Contact Links">
-            <a
-              className="poster-link-linkedin"
-              href="https://www.linkedin.com/in/herald-vann-alalim-417b26298/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              linkedin
-            </a>
-            <a
-              className="poster-link-credly"
-              href="https://www.credly.com/users/herald-alalim"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Credly
-            </a>
-            <a
-              className="poster-link-resume"
-              href="./resume.pdf"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Resume
-            </a>
-            <a className="poster-link-email" href="mailto:heraldvannalalim@gmail.com">
-              HERALDVANNALALIM@GMAIL.COM
-            </a>
+        {/* Right Column: Credential Pill, Core Craft Focus, Secondary Metadata + Year */}
+        <div className="hero-ed-right" ref={rightRef}>
+          <div className="hero-ed-badge-pill">
+            <span className="hero-ed-badge-icon" aria-hidden="true">
+              <Lucide.CheckCircle2 size={18} strokeWidth={2.2} />
+            </span>
+            <span className="hero-ed-badge-label">AWS Certified AI Practitioner</span>
+          </div>
+
+          <div className="hero-ed-focus-list">
+            <span className="hero-ed-focus-kicker">
+              <span className="hero-ed-dot" aria-hidden="true" />
+              <span>(FOCUS)</span>
+            </span>
+            <span className="hero-ed-focus-item">Front-End &amp; UI/UX</span>
+            <span className="hero-ed-focus-item hero-ed-focus-item--green">
+              Machine Learning &amp; Web Apps
+            </span>
+            <span className="hero-ed-focus-item">Software Engineering</span>
+          </div>
+
+          <div className="hero-ed-footer-right">
+            <div className="hero-ed-identity">
+              <span className="hero-ed-identity-kicker">BS Computer Science</span>
+              <span className="hero-ed-identity-name">Map&uacute;a MCM &middot; Davao City</span>
+            </div>
+            <span className="hero-ed-year-pill">2026</span>
           </div>
         </div>
       </div>
 
-      {/* Paper Grain Texture Overlay IN FRONT OF ALL Layers (including Profile) */}
-      <img
-        src="./Image/design/texturebackground.svg"
-        alt=""
-        className="poster-texture-front"
-        aria-hidden="true"
-      />
+      {/* Contact Modal (Displays Email & WhatsApp with One-Click Copy + Direct Links) */}
+      {contactOpen && (
+        <div
+          className="contact-modal-backdrop"
+          onClick={() => setContactOpen(false)}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="contact-modal-title"
+        >
+          <div className="contact-modal-card" onClick={(e) => e.stopPropagation()}>
+            <div className="contact-modal-top">
+              <span className="contact-modal-tag">Direct Contact</span>
+              <button
+                type="button"
+                className="contact-modal-close"
+                onClick={() => setContactOpen(false)}
+                aria-label="Close contact details"
+              >
+                <Lucide.X size={18} />
+              </button>
+            </div>
+
+            <h3 id="contact-modal-title" className="contact-modal-title">
+              Get in <em>touch</em>
+            </h3>
+            <p className="contact-modal-sub">
+              Click to reach me directly or copy my email and WhatsApp details below.
+            </p>
+
+            <div className="contact-modal-list">
+              <div className="contact-modal-row">
+                <div className="contact-row-icon" aria-hidden="true">
+                  <Lucide.Mail size={18} />
+                </div>
+                <div className="contact-row-body">
+                  <span className="contact-row-label">Email</span>
+                  <a
+                    className="contact-row-value"
+                    href="mailto:heraldvannalalim@gmail.com"
+                  >
+                    heraldvannalalim@gmail.com
+                  </a>
+                </div>
+                <div className="contact-row-actions">
+                  <button
+                    type="button"
+                    className="contact-copy-btn"
+                    onClick={() => handleCopy("email", "heraldvannalalim@gmail.com")}
+                    aria-label="Copy email address"
+                  >
+                    {copiedField === "email" ? (
+                      <>
+                        <Lucide.Check size={14} />
+                        <span>Copied</span>
+                      </>
+                    ) : (
+                      <>
+                        <Lucide.Copy size={14} />
+                        <span>Copy</span>
+                      </>
+                    )}
+                  </button>
+                </div>
+              </div>
+
+              <div className="contact-modal-row">
+                <div className="contact-row-icon contact-row-icon--orange" aria-hidden="true">
+                  <Lucide.MessageCircle size={18} />
+                </div>
+                <div className="contact-row-body">
+                  <span className="contact-row-label">WhatsApp</span>
+                  <a
+                    className="contact-row-value"
+                    href="https://wa.me/639664403997"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    09664403997
+                  </a>
+                </div>
+                <div className="contact-row-actions">
+                  <button
+                    type="button"
+                    className="contact-copy-btn"
+                    onClick={() => handleCopy("whatsapp", "09664403997")}
+                    aria-label="Copy WhatsApp number"
+                  >
+                    {copiedField === "whatsapp" ? (
+                      <>
+                        <Lucide.Check size={14} />
+                        <span>Copied</span>
+                      </>
+                    ) : (
+                      <>
+                        <Lucide.Copy size={14} />
+                        <span>Copy</span>
+                      </>
+                    )}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }
 
 const VERTEX_FAN_CARDS = [
-  { companyIdx: 0, title: "KPO Architecture", img: "./Image/company logo/KPOarchitecture.jpg", tone: "#f5ebe0" },
-  { companyIdx: 1, title: "Santa Ana Gin", img: "./Image/company logo/Santa Ana Gin.jpg", tone: "#1c1917", dark: true },
-  { companyIdx: 2, title: "JDL Deliveries", img: "./Image/company logo/JDL-Logo.png", tone: "#0f2744", dark: true },
-  { companyIdx: 3, title: "LuckyCat", img: "./Image/company logo/LuckyCat.png", tone: "#18181b", dark: true },
   { companyIdx: 0, title: "KPO Architecture", img: "./Image/company logo/KPOarchitecture.jpg", tone: "#f5ebe0" },
   { companyIdx: 1, title: "Santa Ana Gin", img: "./Image/company logo/Santa Ana Gin.jpg", tone: "#1c1917", dark: true },
   { companyIdx: 2, title: "JDL Deliveries", img: "./Image/company logo/JDL-Logo.png", tone: "#0f2744", dark: true },
@@ -861,32 +1391,32 @@ function ExperienceSection() {
 
   React.useEffect(() => {
     const count = VERTEX_FAN_CARDS.length;
-    const spacing = 265;
-    const totalWidth = count * spacing;
-    const halfWidth = totalWidth / 2;
     const reducedMotion =
       window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let offset = 0;
+    let phase = 0;
     let lastTime = performance.now();
     let rafId = null;
     let isVisible = true;
 
     const layoutFan = () => {
+      const vw = window.innerWidth || 1440;
+      const spacing = Math.min(380, Math.max(204, (vw - 120) / 4.15));
+      const mid = (count - 1) / 2;
+      const sway = reducedMotion ? 0 : Math.sin(phase) * 14;
+
       for (let i = 0; i < count; i++) {
         const el = fanCardRefs.current[i];
         if (!el) continue;
-        const x = ((i * spacing + offset) % totalWidth) - halfWidth;
-        const maxRange = 760;
-        const t = Math.max(-1.15, Math.min(1.15, x / 620));
-        const absT = Math.abs(t);
-
-        const y = -Math.pow(absT, 1.6) * 42;
-        const z = Math.pow(absT, 1.5) * 95 - 45;
-        const rotY = -t * 32;
-        const opacity = absT > 0.92 ? Math.max(0, 1 - (absT - 0.92) / 0.25) : 1;
+        const rel = i - mid; // -1.5, -0.5, +0.5, +1.5
+        const x = rel * spacing + sway;
+        const absR = Math.abs(rel);
+        const y = Math.pow(absR, 1.55) * 10 - 6;
+        const z = -Math.pow(absR, 1.45) * 28;
+        const rotY = -rel * 11;
+        const opacity = absR > 1 ? 0.92 : 1;
 
         el.style.transform = `translate3d(-50%, 0, 0) translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, ${z.toFixed(1)}px) rotateY(${rotY.toFixed(1)}deg)`;
-        el.style.opacity = Math.abs(x) > maxRange ? "0" : opacity.toFixed(3);
+        el.style.opacity = opacity.toFixed(3);
       }
     };
 
@@ -898,14 +1428,17 @@ function ExperienceSection() {
       const dt = Math.min((now - lastTime) / 1000, 0.05);
       lastTime = now;
       if (!fanPausedRef.current) {
-        offset = (offset + dt * 52) % totalWidth;
+        phase += dt * 0.65;
       }
       layoutFan();
       rafId = window.requestAnimationFrame(animateFan);
     };
 
     layoutFan();
-    if (reducedMotion) return;
+    window.addEventListener("resize", layoutFan, { passive: true });
+    if (reducedMotion) {
+      return () => window.removeEventListener("resize", layoutFan);
+    }
 
     let observer = null;
     if ("IntersectionObserver" in window && sectionRef.current) {
@@ -924,6 +1457,7 @@ function ExperienceSection() {
 
     rafId = window.requestAnimationFrame(animateFan);
     return () => {
+      window.removeEventListener("resize", layoutFan);
       if (observer) observer.disconnect();
       if (rafId !== null) window.cancelAnimationFrame(rafId);
     };
@@ -951,14 +1485,31 @@ function ExperienceSection() {
   return (
     <section className="vertex-exp-section" id="experience" ref={sectionRef} aria-label="Work Experience">
       <div className="vertex-sticky-viewport">
-        <canvas id="galaxy-starfield" aria-hidden="true" />
-        <div className="vertex-cyan-aura" aria-hidden="true" />
+        {/* Single Restrained Upper Watermark Over Open Canvas */}
+        <div className="vertex-exp-watermark" aria-hidden="true">EXPERIENCE</div>
 
         <div className="vertex-inner">
-          {/* Top Vertex Hero Header */}
+          {/* Top Swiss Editorial Header */}
           <header className="vertex-header">
-            <div className="kpo-white-glow" style={{ marginTop: 0, marginBottom: "10px" }}>
-              <h2 className="kpo-title">Work Experience</h2>
+            <div className="kpo-white-glow" style={{ marginTop: 0, marginBottom: "8px" }}>
+              <h2 className="kpo-title">
+                <span className="vertex-title-work">
+                  {"Work".split("").map((ch, idx) => (
+                    <span key={`w-${idx}`} className="kpo-letter" style={{ "--li": idx }}>
+                      <span className="kpo-letter-stroke" aria-hidden="true">{ch}</span>
+                      <span className="kpo-letter-fill">{ch}</span>
+                    </span>
+                  ))}
+                </span>{" "}
+                <span className="vertex-title-accent">
+                  {"Experience".split("").map((ch, idx) => (
+                    <span key={`e-${idx}`} className="kpo-letter" style={{ "--li": idx + 4 }}>
+                      <span className="kpo-letter-stroke" aria-hidden="true">{ch}</span>
+                      <span className="kpo-letter-fill">{ch}</span>
+                    </span>
+                  ))}
+                </span>
+              </h2>
             </div>
 
             <p className="vertex-subtitle">
@@ -966,7 +1517,7 @@ function ExperienceSection() {
             </p>
           </header>
 
-          {/* Curved Sliding Fan of Company Logo Frames Behind Browser */}
+          {/* Balanced 4-Card Curved Arc (Each Company Appears Once) */}
           <div className="vertex-stage-area">
             <div
               className="vertex-fan-row"
@@ -1015,101 +1566,120 @@ function ExperienceSection() {
               ))}
             </div>
 
-            {/* Per-Company macOS Browser Windows (Dark Chrome + Crisp White Body) */}
-            <div className="vertex-browser-stack">
-              {/* Search-Engine Welcoming Landing Page */}
-              <article
-                key="vertex-browser-welcome"
-                className={`vertex-browser ${activeIdx === -1 ? "is-active" : "is-past"}`}
-                aria-hidden={activeIdx !== -1}
-                inert={activeIdx !== -1 ? "" : undefined}
-              >
-                <div className="vertex-browser-chrome">
-                  <div className="mac-dots" aria-hidden="true">
-                    <span className="mac-dot mac-dot--close" />
-                    <span className="mac-dot mac-dot--min" />
-                    <span className="mac-dot mac-dot--max" />
-                  </div>
-                  <div className="vertex-url-pill">
-                    <Lucide.Search size={12} />
-                    <span>Work Experience Search</span>
-                  </div>
-                  <span className="vertex-chrome-tag">Experience Index</span>
-                </div>
-
-                <div className="vertex-browser-white vertex-welcome-body">
-                  <div className="vertex-welcome-hero">
-                    <h3 className="vertex-welcome-title">
-                      Check Out My <span className="vertex-welcome-accent">Work Experience</span> 😊
-                    </h3>
-                    <p className="vertex-welcome-sub">
-                      Search by company, role, or skill to inspect my resume experience, or click any card above to open a showcase.
-                    </p>
-                  </div>
-
-                  <form
-                    className="vertex-welcome-searchbar"
-                    onSubmit={(e) => {
-                      e.preventDefault();
-                      if (welcomeMatches.length > 0) {
-                        selectCompany(welcomeMatches[0].idx);
-                      }
-                    }}
-                  >
-                    <Lucide.Search size={16} className="vertex-welcome-search-icon" />
-                    <input
-                      id="welcome-exp-search"
-                      name="welcome-exp-search"
-                      type="text"
-                      value={welcomeQuery}
-                      onChange={(e) => setWelcomeQuery(e.target.value)}
-                      placeholder="Search KPO Architecture, Santa Ana Gin, JDL Deliveries, LuckyCat..."
-                      aria-label="Search work experience"
-                    />
-                    {welcomeQuery && (
-                      <button
-                        type="button"
-                        className="vertex-welcome-clear"
-                        onClick={() => setWelcomeQuery("")}
-                        aria-label="Clear search"
-                      >
-                        Clear
-                      </button>
-                    )}
-                    <button type="submit" className="vertex-welcome-submit">
-                      Open
-                    </button>
-                  </form>
-
-                  {welcomeQuery.trim() && (
-                    <div className="vertex-welcome-results" role="list" aria-label="Search results">
-                      {welcomeMatches.length > 0 ? (
-                        welcomeMatches.map(({ exp, idx }) => (
-                          <button
-                            key={`welcome-result-${exp.id}`}
-                            type="button"
-                            role="listitem"
-                            className="vertex-welcome-result-item"
-                            onClick={() => selectCompany(idx)}
-                          >
-                            <span>{exp.company}</span>
-                            <span className="vertex-welcome-result-role">{exp.role}</span>
-                          </button>
-                        ))
-                      ) : (
-                        <div className="vertex-welcome-empty">
-                          <span>No matching company for &ldquo;{welcomeQuery}&rdquo;.</span>
-                          <button type="button" onClick={() => setWelcomeQuery("")}>
-                            Reset search
-                          </button>
-                        </div>
-                      )}
+            {/* Crisp 1px Hairline Framing Above Browser */}
+            <div className="vertex-browser-frame-wrap">
+              {/* Per-Company macOS Browser Windows */}
+              <div className="vertex-browser-stack">
+                {/* Search-Engine Welcoming Landing Page */}
+                <article
+                  key="vertex-browser-welcome"
+                  className={`vertex-browser ${activeIdx === -1 ? "is-active" : "is-past"}`}
+                  aria-hidden={activeIdx !== -1}
+                  inert={activeIdx !== -1 ? "" : undefined}
+                >
+                  <div className="vertex-browser-chrome">
+                    <div className="mac-dots" aria-hidden="true">
+                      <span className="mac-dot mac-dot--close" />
+                      <span className="mac-dot mac-dot--min" />
+                      <span className="mac-dot mac-dot--max" />
                     </div>
-                  )}
+                    <div className="vertex-url-pill">
+                      <Lucide.Search size={12} />
+                      <span>Work Experience Search</span>
+                    </div>
+                    <span className="vertex-chrome-tag">Experience Index</span>
+                  </div>
 
-                  <p className="vertex-welcome-hint">Click any company card above or search to open a showcase</p>
-                </div>
-              </article>
+                  <div className="vertex-browser-white vertex-welcome-body">
+                    <div className="vertex-welcome-hero">
+                      <h3 className="vertex-welcome-title">
+                        Take a look at <span className="vertex-welcome-accent">where I&rsquo;ve worked</span>
+                      </h3>
+                      <p className="vertex-welcome-sub">
+                        Search by company, role, or skill to inspect my resume experience, or choose a company below.
+                      </p>
+                    </div>
+
+                    <form
+                      className="vertex-welcome-searchbar"
+                      onSubmit={(e) => {
+                        e.preventDefault();
+                        if (welcomeMatches.length > 0) {
+                          selectCompany(welcomeMatches[0].idx);
+                        }
+                      }}
+                    >
+                      <Lucide.Search size={16} className="vertex-welcome-search-icon" />
+                      <input
+                        id="welcome-exp-search"
+                        name="welcome-exp-search"
+                        type="text"
+                        value={welcomeQuery}
+                        onChange={(e) => setWelcomeQuery(e.target.value)}
+                        placeholder="Search company, role, or skill..."
+                        aria-label="Search work experience"
+                      />
+                      {welcomeQuery && (
+                        <button
+                          type="button"
+                          className="vertex-welcome-clear"
+                          onClick={() => setWelcomeQuery("")}
+                          aria-label="Clear search"
+                        >
+                          Clear
+                        </button>
+                      )}
+                      <button type="submit" className="vertex-welcome-submit">
+                        Open
+                      </button>
+                    </form>
+
+                    {welcomeQuery.trim() ? (
+                      <div className="vertex-welcome-results" role="list" aria-label="Search results">
+                        {welcomeMatches.length > 0 ? (
+                          welcomeMatches.map(({ exp, idx }) => (
+                            <button
+                              key={`welcome-result-${exp.id}`}
+                              type="button"
+                              role="listitem"
+                              className="vertex-welcome-result-item"
+                              onClick={() => selectCompany(idx)}
+                            >
+                              <span>{exp.company}</span>
+                              <span className="vertex-welcome-result-role">{exp.role}</span>
+                            </button>
+                          ))
+                        ) : (
+                          <div className="vertex-welcome-empty">
+                            <span>No matching company for &ldquo;{welcomeQuery}&rdquo;.</span>
+                            <button type="button" onClick={() => setWelcomeQuery("")}>
+                              Reset search
+                            </button>
+                          </div>
+                        )}
+                      </div>
+                    ) : (
+                      <div className="vertex-quick-chips" role="group" aria-label="Quick company shortcuts">
+                        {[
+                          { label: "JDL Deliveries", idx: 2 },
+                          { label: "Santa Ana Gin", idx: 1 },
+                          { label: "LuckyCat", idx: 3 },
+                          { label: "KPO Architecture", idx: 0 },
+                        ].map((item) => (
+                          <button
+                            key={item.label}
+                            type="button"
+                            className="vertex-quick-chip"
+                            onClick={() => selectCompany(item.idx)}
+                          >
+                            <span>{item.label}</span>
+                            <Lucide.ArrowUpRight size={13} strokeWidth={2.2} />
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </article>
 
               {EXPERIENCES.map((exp, idx) => {
                 const isActive = idx === activeIdx;
@@ -1282,6 +1852,7 @@ function ExperienceSection() {
                   </article>
                 );
               })}
+              </div>
             </div>
           </div>
         </div>
@@ -1503,12 +2074,12 @@ function PersonalProjectsSection() {
   return (
     <section className="proj-dark-section" id="projects" aria-label="Projects">
       <div className="proj-dark-container">
-        {/* Top Editorial Intro */}
+        {/* Left Editorial Intro (Separated by 1px Swiss Hairline Rule) */}
         <header className="proj-intro">
           <h2 className="proj-intro-title">
             Projects built for
             <br />
-            web and AI tools
+            <em>web and AI</em>
           </h2>
 
           <p className="proj-intro-sub">
@@ -1525,53 +2096,89 @@ function PersonalProjectsSection() {
             }}
           >
             <span className="proj-cta-circle" aria-hidden="true">
-              &#8594;
+              <Lucide.ArrowRight size={16} />
             </span>
             <span>Start Exploring Now</span>
           </a>
+
+          <span className="proj-count-line">02 Selected Builds</span>
         </header>
 
-        {/* Two Glowing Gradient-Bordered Square Cards */}
+        {/* Two Rebalanced 2-Column Editorial Build Cards */}
         <div className="proj-cards-grid" id="project-cards">
-          {/* Square 1: Academic Builds */}
+          {/* Card 01: Academic Build */}
           <div
             className="proj-square-wrap proj-square-wrap--coral"
             onClick={() => setOpenFolder("academic")}
             role="button"
             tabIndex={0}
-            onKeyDown={(e) => e.key === "Enter" && setOpenFolder("academic")}
+            onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && setOpenFolder("academic")}
           >
             <div className="proj-square-card">
-              <div className="proj-square-icon proj-square-icon--coral">
-                <Lucide.FolderOpen size={76} strokeWidth={1.45} />
+              <div className="proj-card-left">
+                <div className="proj-square-icon proj-square-icon--coral">
+                  <Lucide.FolderOpen size={64} strokeWidth={1.5} />
+                </div>
+                <div className="proj-square-copy">
+                  <span className="proj-card-kicker">Capstone &middot; Computer Vision</span>
+                  <h3 className="proj-square-title">Academic Build</h3>
+                  <p className="proj-square-desc">
+                    BioScan is a school capstone web app built to detect different types of biomedical waste.
+                  </p>
+                </div>
               </div>
-              <div className="proj-square-copy">
-                <h3 className="proj-square-title">Academic Builds</h3>
-                <p className="proj-square-desc">
-                  BioScan is a school capstone web app built to detect different types of biomedical waste.
-                </p>
+
+              <div className="proj-card-right">
+                <span className="proj-card-arrow" aria-hidden="true">
+                  <Lucide.ArrowUpRight size={18} strokeWidth={2} />
+                </span>
+                <div className="proj-card-tags" aria-label="BioScan technologies">
+                  <span>React</span>
+                  <span>FastAPI</span>
+                  <span>Computer Vision</span>
+                  <span>Vercel</span>
+                </div>
               </div>
+
+              <span className="proj-card-index" aria-hidden="true">01</span>
             </div>
           </div>
 
-          {/* Square 2: Personal Builds */}
+          {/* Card 02: Personal Build */}
           <div
             className="proj-square-wrap proj-square-wrap--cyan"
             onClick={handleOpenPersonal}
             role="button"
             tabIndex={0}
-            onKeyDown={(e) => e.key === "Enter" && handleOpenPersonal()}
+            onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && handleOpenPersonal()}
           >
             <div className="proj-square-card">
-              <div className="proj-square-icon proj-square-icon--cyan">
-                <Lucide.Layers size={76} strokeWidth={1.45} />
+              <div className="proj-card-left">
+                <div className="proj-square-icon proj-square-icon--cyan">
+                  <Lucide.Layers size={64} strokeWidth={1.5} />
+                </div>
+                <div className="proj-square-copy">
+                  <span className="proj-card-kicker">Marketplace &middot; Edge Web App</span>
+                  <h3 className="proj-square-title">Personal Build</h3>
+                  <p className="proj-square-desc">
+                    Croftu is a local community marketplace and shop management app running on Cloudflare Workers.
+                  </p>
+                </div>
               </div>
-              <div className="proj-square-copy">
-                <h3 className="proj-square-title">Personal Builds</h3>
-                <p className="proj-square-desc">
-                  Croftu is a local community marketplace and shop management app running on Cloudflare Workers.
-                </p>
+
+              <div className="proj-card-right">
+                <span className="proj-card-arrow" aria-hidden="true">
+                  <Lucide.ArrowUpRight size={18} strokeWidth={2} />
+                </span>
+                <div className="proj-card-tags" aria-label="Croftu technologies">
+                  <span>Cloudflare Workers</span>
+                  <span>D1 SQL</span>
+                  <span>React</span>
+                  <span>3-Role UI</span>
+                </div>
               </div>
+
+              <span className="proj-card-index" aria-hidden="true">02</span>
             </div>
           </div>
         </div>
@@ -1592,7 +2199,7 @@ function PersonalProjectsSection() {
             <div className="proj-modal-card">
               <div className="proj-modal-top">
                 <span className={`proj-modal-tag ${openFolder === "academic" ? "is-coral" : "is-cyan"}`}>
-                  {openFolder === "academic" ? "Academic Builds" : "Personal Builds"}
+                  {openFolder === "academic" ? "Academic Build" : "Personal Build"}
                 </span>
                 <button
                   type="button"
@@ -1741,10 +2348,84 @@ function PersonalProjectsSection() {
   );
 }
 
-/* 4. TOOLS & TECHNOLOGIES — 3D Rotating Geodesic Globe Card Showcase */
+function describePhWeather(code) {
+  if (code === 0) return "Clear Sky";
+  if (code >= 1 && code <= 2) return "Partly Cloudy";
+  if (code === 3) return "Overcast";
+  if (code === 45 || code === 48) return "Morning Haze";
+  if (code >= 51 && code <= 57) return "Light Drizzle";
+  if (code >= 61 && code <= 67) return "Tropical Rain";
+  if (code >= 80 && code <= 82) return "Rain Showers";
+  if (code >= 95) return "Thunderstorm";
+  return "Partly Cloudy";
+}
+
+function formatZoneClock(nowMs, timeZone) {
+  try {
+    return new Intl.DateTimeFormat("en-US", {
+      timeZone,
+      hour: "numeric",
+      minute: "2-digit",
+      hour12: true,
+    }).format(new Date(nowMs));
+  } catch (e) {
+    return "--:--";
+  }
+}
+
+function formatIssueMonthYear(nowMs) {
+  try {
+    return new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Manila",
+      month: "short",
+      year: "numeric",
+    })
+      .format(new Date(nowMs))
+      .toUpperCase();
+  } catch (e) {
+    return "DEC 2026";
+  }
+}
+
+const BARCODE_BARS = [
+  4, 2, 2, 6, 3, 2, 4, 2, 2, 5, 2, 3, 2, 6, 2, 2, 4, 3, 2, 5, 2, 2, 3, 4, 2, 6, 2, 2, 4, 2, 5, 3, 2, 2, 4, 3, 2, 6, 2, 4,
+];
+
+function MagazineBarcode() {
+  let y = 0;
+  const rects = [];
+  BARCODE_BARS.forEach((w, idx) => {
+    const gap = idx % 3 === 0 ? 4 : 2;
+    rects.push(<rect key={idx} x="0" y={y} width="54" height={w} fill="#141413" />);
+    y += w + gap;
+  });
+
+  return (
+    <div className="mag-barcode-wrap" aria-hidden="true">
+      <svg
+        className="mag-barcode-svg"
+        viewBox={`0 0 54 ${y}`}
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        {rects}
+      </svg>
+      <span className="mag-barcode-digits">2 02608 15048 0</span>
+    </div>
+  );
+}
+
+/* 4. TOOLS & TECHNOLOGIES — Minimal High-Contrast Magazine Spread + 3D Globe */
 function ToolsSection() {
   const [selectedToolIdx, setSelectedToolIdx] = React.useState(null);
+  const [clockNow, setClockNow] = React.useState(() => Date.now());
+  const [phWeather, setPhWeather] = React.useState({
+    status: "loading",
+    tempC: null,
+    code: 1,
+  });
   const sectionRef = React.useRef(null);
+  const stageRef = React.useRef(null);
   const cardRefs = React.useRef([]);
   const renderNowRef = React.useRef(null);
   const globeState = React.useRef({
@@ -1759,6 +2440,38 @@ function ToolsSection() {
     lastY: 0,
     moved: false,
   });
+
+  React.useEffect(() => {
+    const timer = window.setInterval(() => setClockNow(Date.now()), 30000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  React.useEffect(() => {
+    let active = true;
+    const ctrl = new AbortController();
+    fetch(
+      "https://api.open-meteo.com/v1/forecast?latitude=14.5995&longitude=120.9842&current=temperature_2m,weather_code&timezone=Asia%2FManila",
+      { signal: ctrl.signal }
+    )
+      .then((res) => (res.ok ? res.json() : Promise.reject(new Error("weather status"))))
+      .then((json) => {
+        if (!active || !json || !json.current) return;
+        const c = json.current;
+        setPhWeather({
+          status: "ready",
+          tempC: Math.round(c.temperature_2m),
+          code: Number.isFinite(c.weather_code) ? c.weather_code : 1,
+        });
+      })
+      .catch(() => {
+        if (!active) return;
+        setPhWeather((prev) => (prev.status === "ready" ? prev : { ...prev, status: "fallback" }));
+      });
+    return () => {
+      active = false;
+      ctrl.abort();
+    };
+  }, []);
 
   // Uniformly spaced points across a true unit sphere S^2 (Thomson repulsion for max equal separation)
   const globeItems = React.useMemo(() => {
@@ -1832,13 +2545,29 @@ function ToolsSection() {
       const cosX = Math.cos(st.rotX);
       const sinX = Math.sin(st.rotX);
 
-      // Equal radius R across X, Y, Z for a pure spherical Earth globe (never oval)
+      // Equal radius R across X, Y, Z sized generously for a bold, commanding 3D globe
       const vw = window.innerWidth;
+      const stageW = stageRef.current ? stageRef.current.clientWidth : vw;
+      const stageH = stageRef.current ? stageRef.current.clientHeight : 520;
+      const fitDim = Math.min(stageW, stageH + 90);
       const R =
-        vw < 900
-          ? Math.max(122, Math.min(205, (vw - 98) / 2))
-          : Math.min(252, Math.max(200, vw * 0.178));
-      const baseScale = vw >= 1100 ? 1 : Math.max(0.62, vw / 1100);
+        vw < 640
+          ? Math.max(92, Math.min(130, (stageW - 116) / 2.24))
+          : vw < 900
+            ? Math.max(134, Math.min(196, (stageW - 100) / 2.15))
+            : Math.min(340, Math.max(205, (fitDim - 72) / 2));
+      const baseScale =
+        vw >= 1100
+          ? Math.min(1.12, Math.max(0.9, fitDim / 480))
+          : vw < 640
+            ? Math.max(0.86, Math.min(0.96, vw / 410))
+            : Math.max(0.76, vw / 1020);
+
+      const toolsEl = sectionRef.current;
+      const rawToolsP = toolsEl ? parseFloat(toolsEl.style.getPropertyValue("--tools-p") || "1") : 1;
+      const toolsP = Number.isFinite(rawToolsP) ? rawToolsP : 1;
+      const radiusExpand = reducedMotion ? 1 : 0.62 + 0.38 * toolsP;
+      const effectiveR = R * radiusExpand;
 
       for (let i = 0; i < globeItems.length; i++) {
         const item = globeItems[i];
@@ -1851,22 +2580,22 @@ function ToolsSection() {
         const y2 = item.y * cosX - z1 * sinX;
         const z2 = item.y * sinX + z1 * cosX;
 
-        const px = x1 * R;
-        const py = y2 * R;
-        const pz = z2 * R;
+        const px = x1 * effectiveR * 1.12;
+        const py = y2 * effectiveR * 0.94;
+        const pz = z2 * effectiveR;
 
         const depthNorm = (z2 + 1) / 2; // 0 (receding back) .. 1 (front center)
-        const scale = (0.60 + depthNorm * 0.44) * baseScale;
-        const opacity = 0.24 + depthNorm * 0.76;
-        const blurPx = !reducedMotion && depthNorm < 0.34 ? ((0.34 - depthNorm) / 0.34) * 1.4 : 0;
+        const scale = (0.68 + depthNorm * 0.32) * baseScale;
+        const opacity = 0.42 + depthNorm * 0.58;
+        const blurPx = !reducedMotion && depthNorm < 0.28 ? ((0.28 - depthNorm) / 0.28) * 0.7 : 0;
 
-        // Subtle globe tangent tilt (kept within ±24deg so back cards remain readable)
-        const tiltY = x1 * 24;
-        const tiltX = -y2 * 18;
+        // Subtle globe tangent tilt (kept within ±20deg so cards remain crisp and legible)
+        const tiltY = x1 * 20;
+        const tiltX = -y2 * 16;
 
         el.style.transform = `translate3d(-50%, -50%, 0) translate3d(${px.toFixed(1)}px, ${py.toFixed(1)}px, ${pz.toFixed(1)}px) rotateY(${tiltY.toFixed(1)}deg) rotateX(${tiltX.toFixed(1)}deg) scale(${scale.toFixed(3)})`;
         el.style.opacity = opacity.toFixed(3);
-        el.style.filter = blurPx > 0.08 ? `blur(${blurPx.toFixed(2)}px)` : "none";
+        el.style.filter = blurPx > 0.06 ? `blur(${blurPx.toFixed(2)}px)` : "none";
         el.style.zIndex = String(10 + Math.round(depthNorm * 90));
       }
     };
@@ -1929,13 +2658,30 @@ function ToolsSection() {
       if (resizeTimer) window.clearTimeout(resizeTimer);
       resizeTimer = window.setTimeout(layoutGlobe, 70);
     };
+    let lastScrollY = window.scrollY;
+    const onScrollSpin = () => {
+      if (!isVisible || reducedMotion) return;
+      const curY = window.scrollY;
+      const delta = curY - lastScrollY;
+      lastScrollY = curY;
+      const st = globeState.current;
+      if (!st.isDragging && Math.abs(delta) > 0.5) {
+        st.rotX += delta * 0.0022;
+        st.rotY += delta * 0.0014;
+        st.velX = Math.max(-2.5, Math.min(2.5, st.velX + delta * 0.0065));
+        st.velY = Math.max(-2.0, Math.min(2.0, st.velY + delta * 0.0034));
+        layoutGlobe();
+      }
+    };
     window.addEventListener("resize", onResize, { passive: true });
+    window.addEventListener("scroll", onScrollSpin, { passive: true });
     if (!reducedMotion) {
       rafId = window.requestAnimationFrame(tick);
     }
 
     return () => {
       window.removeEventListener("resize", onResize);
+      window.removeEventListener("scroll", onScrollSpin);
       if (resizeTimer) window.clearTimeout(resizeTimer);
       if (observer) observer.disconnect();
       if (rafId !== null) window.cancelAnimationFrame(rafId);
@@ -1996,6 +2742,9 @@ function ToolsSection() {
   };
 
   const activeTool = selectedToolIdx !== null ? FEATURES[selectedToolIdx] : null;
+  const weatherLabel = describePhWeather(phWeather.code);
+  const phClock = formatZoneClock(clockNow, "Asia/Manila");
+  const issueDate = formatIssueMonthYear(clockNow);
 
   return (
     <section
@@ -2004,7 +2753,7 @@ function ToolsSection() {
       id="tools"
       aria-label="Tools and Technologies"
     >
-      {/* Top Bar Corners */}
+      {/* Minimal Top Masthead: Title Left, Magazine Issue Stamp Right */}
       <div className="orbit-top-row">
         <div className="orbit-top-left">
           <span className="orbit-eyebrow">
@@ -2026,54 +2775,99 @@ function ToolsSection() {
         </div>
 
         <div className="orbit-top-right">
-          <span className="orbit-counter">
-            {selectedToolIdx !== null
-              ? `${String(selectedToolIdx + 1).padStart(2, "0")} / ${String(FEATURES.length).padStart(2, "0")}`
-              : `00 / ${String(FEATURES.length).padStart(2, "0")}`}
-          </span>
-          <div className="orbit-meta-cols">
-            <span>Frontend &amp; Design</span>
-            <span>Backend, Cloud &amp; Data</span>
+          <span className="mag-issue-no">NO. {String(FEATURES.length).padStart(3, "0")}</span>
+          <span className="mag-issue-date">{issueDate}</span>
+        </div>
+      </div>
+
+      {/* Editorial Cover Spread: Left Spine + Barcode | Center 3D Globe | 3 Minimal Right Blocks */}
+      <div className="orbit-magazine-spread">
+        {/* Left Spine Column: Rotated Display Wordmark + Retail Barcode */}
+        <aside className="orbit-mag-col orbit-mag-col--left" aria-hidden="true">
+          <div className="mag-spine-lockup">
+            <div className="mag-spine-kicker">
+              <span>PORTFOLIO</span>
+              <span>FEATURE</span>
+            </div>
+            <div className="mag-spine-title">
+              <span className="mag-spine-the">THE</span>
+              <span className="mag-spine-word">STACK</span>
+            </div>
+          </div>
+          <MagazineBarcode />
+        </aside>
+
+        {/* Center Feature Column: Larger 3D Rotating Sphere with Subtle Watermark (No Circle) */}
+        <div className="orbit-mag-center">
+          <div
+            ref={stageRef}
+            className="orbit-sphere-stage"
+            onPointerEnter={onGlobePointerEnter}
+            onPointerDown={onGlobePointerDown}
+            onPointerMove={onGlobePointerMove}
+            onPointerUp={onGlobePointerUp}
+            onPointerCancel={onGlobePointerUp}
+            onPointerLeave={onGlobePointerLeave}
+          >
+            <div className="orbit-stack-watermark" aria-hidden="true">STACK</div>
+            <div className="orbit-sphere-origin">
+              {globeItems.map((item, i) => (
+                <button
+                  key={`globe-tool-${i}`}
+                  type="button"
+                  ref={(el) => {
+                    cardRefs.current[i] = el;
+                  }}
+                  className="orbit-tool-card"
+                  onClick={() => {
+                    if (!globeState.current.moved) setSelectedToolIdx(item.featureIdx);
+                  }}
+                  title={item.feature.title}
+                >
+                  <div className="orbit-tool-logo">{item.feature.icon}</div>
+                  <span className="orbit-tool-name">{item.feature.title}</span>
+                </button>
+              ))}
+            </div>
           </div>
         </div>
-      </div>
 
-      {/* Interactive 3D Rotating Geodesic Globe Card Showcase */}
-      <div
-        className="orbit-sphere-stage"
-        onPointerEnter={onGlobePointerEnter}
-        onPointerDown={onGlobePointerDown}
-        onPointerMove={onGlobePointerMove}
-        onPointerUp={onGlobePointerUp}
-        onPointerCancel={onGlobePointerUp}
-        onPointerLeave={onGlobePointerLeave}
-      >
-        <div className="orbit-sphere-origin">
-          {globeItems.map((item, i) => (
+        {/* Right Side Column: 3 Sparse High-Contrast Data Blocks Separated by 1px Hairline Dividers */}
+        <aside className="orbit-mag-col orbit-mag-col--right" aria-label="Featured Stack Info">
+          <div className="mag-feature-block">
+            <span className="mag-feature-tag">WEATHER &middot; PHILIPPINES</span>
+            <strong className="mag-feature-big">
+              {phWeather.tempC !== null ? `${phWeather.tempC}°C Manila` : "Manila, PH"}
+            </strong>
+            <span className="mag-feature-sub">
+              {phWeather.status === "ready" ? `${weatherLabel} · ${phClock}` : `PHT · ${phClock}`}
+            </span>
+          </div>
+
+          <div className="mag-feature-block">
+            <span className="mag-feature-tag">CORE BUILD</span>
+            <strong className="mag-feature-big">UI, API &amp; Cloud</strong>
+            <span className="mag-feature-sub">React, FastAPI &amp; Cloudflare</span>
+          </div>
+
+          <div className="mag-feature-block">
+            <span className="mag-feature-tag">DIRECTORY</span>
             <button
-              key={`globe-tool-${i}`}
               type="button"
-              ref={(el) => {
-                cardRefs.current[i] = el;
-              }}
-              className="orbit-tool-card"
-              onClick={() => {
-                if (!globeState.current.moved) setSelectedToolIdx(item.featureIdx);
-              }}
-              title={item.feature.title}
+              className="mag-feature-btn"
+              onClick={() => setSelectedToolIdx(0)}
             >
-              <div className="orbit-tool-logo">{item.feature.icon}</div>
-              <span className="orbit-tool-name">{item.feature.title}</span>
+              Inspect {FEATURES.length} Tools &#8599;
             </button>
-          ))}
-        </div>
+            <span className="mag-feature-sub">480h Client Work &middot; 15 Core Tools</span>
+          </div>
+        </aside>
       </div>
 
-      {/* Bottom Row Corners + Center Pill */}
+      {/* Bottom Magazine Colophon + Center Pill */}
       <div className="orbit-bottom-row">
         <p className="orbit-bottom-desc">
-          From semantic HTML and interactive React interfaces to cloud infrastructure and visual
-          design systems, a modular stack built to ship fast applications while exploring new tools.
+          A modular stack combining clean interfaces, Python APIs, cloud tooling, and interactive prototypes.
         </p>
 
         <button
@@ -2148,54 +2942,106 @@ function ToolsSection() {
   );
 }
 
-const FOLIO_ORBIT_CARDS = [
+const FOLIO_STAGE_CARDS = [
+  // Wave 1 (Primary 9 cards matching the exact asymmetric layout at ~0.45 progress)
   {
     certIdx: 0,
+    wave: 1,
     title: "AWS Certified AI Practitioner",
     sub: "Amazon Web Services",
     bg: "#ef4423",
     ink: "#111111",
     badge: "./Image/certificates/aws-certified-ai-practitioner.png",
     posClass: "folio-card--tl",
+    baseRot: -9,
+    side: -1,
+    depth: "outer",
+    inwardX: 125,
+    inwardY: 78,
+    arrivalRot: -8,
+    parallaxY: -152,
+    driftRot: -5.2,
+    topRow: true,
   },
   {
     certIdx: 1,
+    wave: 1,
     title: "IT Specialist: Data Analytics",
     sub: "Certiport · Credly",
     bg: "#1d4ed8",
     ink: "#ffffff",
     badge: "./Image/certificates/it-specialist-data-analytics.png",
     posClass: "folio-card--ml",
+    baseRot: 7,
+    side: -1,
+    depth: "outer",
+    inwardX: 120,
+    inwardY: -64,
+    arrivalRot: 7,
+    parallaxY: -136,
+    driftRot: 4.6,
+    topRow: false,
   },
   {
     certIdx: 2,
+    wave: 1,
     title: "Excel Associate (2019)",
     sub: "Microsoft Office Specialist",
     bg: "#cbb4f6",
     ink: "#111111",
     badge: "./Image/certificates/microsoft-office-specialist-excel-associate-office-2019.png",
     posClass: "folio-card--bl",
+    baseRot: -6,
+    side: -1,
+    depth: "outer",
+    inwardX: 88,
+    inwardY: -82,
+    arrivalRot: -6,
+    parallaxY: -116,
+    driftRot: -4.2,
+    topRow: false,
   },
   {
     certIdx: 3,
+    wave: 1,
     title: "Foundations of UX Design",
     sub: "Google · Coursera",
     bg: "#d4d4d8",
     ink: "#111111",
     badge: "./Image/certificates/Foundations of User Experience (UX) Design.jpg",
     posClass: "folio-card--tcl",
+    baseRot: 9,
+    side: -1,
+    depth: "inner",
+    inwardX: 74,
+    inwardY: 84,
+    arrivalRot: 7,
+    parallaxY: -64,
+    driftRot: 3.5,
+    topRow: true,
   },
   {
     certIdx: 7,
+    wave: 1,
     title: "Intro to Machine Learning",
     sub: "Duke University · Coursera",
     bg: "#141414",
     ink: "#d9f932",
     badge: "./Image/certificates/Introduction to Machine Learning.jpg",
     posClass: "folio-card--tcr",
+    baseRot: -9,
+    side: 1,
+    depth: "inner",
+    inwardX: -74,
+    inwardY: 84,
+    arrivalRot: -7,
+    parallaxY: -62,
+    driftRot: -3.5,
+    topRow: true,
   },
   {
     certIdx: 8,
+    wave: 1,
     title: "Data Mining Methods",
     sub: "CU Boulder · Coursera",
     bg: "#ffffff",
@@ -2203,74 +3049,404 @@ const FOLIO_ORBIT_CARDS = [
     accentLine: "#ef4423",
     badge: "./Image/certificates/Data Mining Methods.jpg",
     posClass: "folio-card--tr",
+    baseRot: 7,
+    side: 1,
+    depth: "outer",
+    inwardX: -128,
+    inwardY: 42,
+    arrivalRot: 8,
+    parallaxY: -148,
+    driftRot: 5.4,
+    topRow: true,
   },
   {
     certIdx: 9,
+    wave: 1,
     title: "Software Engineering",
     sub: "IBM · Coursera",
     bg: "#e7f128",
     ink: "#111111",
     badge: "./Image/certificates/Introduction to Software Engineering.jpg",
     posClass: "folio-card--mr",
+    baseRot: -6,
+    side: 1,
+    depth: "outer",
+    inwardX: -92,
+    inwardY: -82,
+    arrivalRot: -7,
+    parallaxY: -134,
+    driftRot: -4.6,
+    topRow: false,
   },
   {
-    certIdx: 10,
-    title: "Networking & Storage",
-    sub: "IBM · Coursera",
-    bg: "#1b4332",
+    certIdx: 12,
+    wave: 1,
+    title: "Virtual Internship Certificate",
+    sub: "KPO Architecture · 480h",
+    bg: "#13584f",
     ink: "#f8fafc",
-    badge: "./Image/certificates/Introduction to Networking and Storage.jpg",
+    badge: "./Image/certificates/internship certification.jpg",
     posClass: "folio-card--bc1",
+    baseRot: 6,
+    side: -1,
+    depth: "inner",
+    inwardX: 38,
+    inwardY: -90,
+    arrivalRot: 5,
+    parallaxY: -54,
+    driftRot: 3.2,
+    topRow: false,
   },
   {
     certIdx: 11,
+    wave: 1,
     title: "Programming IoT Boards",
     sub: "POSTECH · Coursera",
     bg: "#f3f4f6",
     ink: "#111111",
     badge: "./Image/certificates/Introduction and Programming with IoT Boards.jpg",
     posClass: "folio-card--bc2",
+    baseRot: -5,
+    side: 1,
+    depth: "inner",
+    inwardX: -38,
+    inwardY: -90,
+    arrivalRot: -5,
+    parallaxY: -56,
+    driftRot: -3.2,
+    topRow: false,
+  },
+  // Wave 2 (Extra 4 credentials entering gently from below in the outer lanes during 0.47 -> 0.72)
+  {
+    certIdx: 4,
+    wave: 2,
+    w2Idx: 0,
+    title: "Start the UX Design Process",
+    sub: "Google · Coursera",
+    bg: "#fde68a",
+    ink: "#111111",
+    badge: "./Image/certificates/Start the UX Design Process Empathize Define and Ideate.jpg",
+    posClass: "folio-card--w2-l1",
+    baseRot: -6,
+    side: -1,
+    depth: "outer",
+  },
+  {
+    certIdx: 5,
+    wave: 2,
+    w2Idx: 1,
+    title: "Conduct UX Research",
+    sub: "Google · Coursera",
+    bg: "#bae6fd",
+    ink: "#111111",
+    badge: "./Image/certificates/Conduct UX Research and Test Early Concepts.jpg",
+    posClass: "folio-card--w2-l2",
+    baseRot: 5,
+    side: -1,
+    depth: "inner",
+  },
+  {
+    certIdx: 6,
+    wave: 2,
+    w2Idx: 2,
+    title: "UX for Social Good",
+    sub: "Google · Coursera",
+    bg: "#bbf7d0",
+    ink: "#111111",
+    badge: "./Image/certificates/Design a User Experience for Social Good & Prepare for Jobs.jpg",
+    posClass: "folio-card--w2-r1",
+    baseRot: -5,
+    side: 1,
+    depth: "inner",
+  },
+  {
+    certIdx: 10,
+    wave: 2,
+    w2Idx: 3,
+    title: "Networking & Storage",
+    sub: "IBM · Coursera",
+    bg: "#1b4332",
+    ink: "#f8fafc",
+    badge: "./Image/certificates/Introduction to Networking and Storage.jpg",
+    posClass: "folio-card--w2-r2",
+    baseRot: 6,
+    side: 1,
+    depth: "outer",
   },
 ];
 
-/* 5. CERTIFICATIONS — Folio Room Orbit Gallery */
+function smooth01(t) {
+  const c = t < 0 ? 0 : t > 1 ? 1 : t;
+  return c * c * (3 - 2 * c);
+}
+
+function rangeP(p, a, b) {
+  return clamp01((p - a) / (b - a));
+}
+
+/* 5. CERTIFICATIONS — Sticky Scroll-Scrubbed Folio Room Orbit Gallery */
 function CertificationsSection() {
   const [query, setQuery] = React.useState("");
   const [selectedCert, setSelectedCert] = React.useState(null);
+  const [isDesktop, setIsDesktop] = React.useState(() =>
+    typeof window !== "undefined" ? window.innerWidth >= 1024 : true
+  );
+
+  const sectionRef = React.useRef(null);
+  const stageRef = React.useRef(null);
+  const centerRef = React.useRef(null);
+  const slotRefs = React.useRef([]);
 
   const trimmedQuery = query.trim().toLowerCase();
   const isFiltered = Boolean(trimmedQuery);
 
-  const filteredCerts = CERTIFICATIONS.filter((cert) => {
-    return (
-      !trimmedQuery ||
-      cert.title.toLowerCase().includes(trimmedQuery) ||
-      cert.issuer.toLowerCase().includes(trimmedQuery) ||
-      cert.description.toLowerCase().includes(trimmedQuery)
-    );
-  });
+  const filteredCerts = React.useMemo(() => {
+    return CERTIFICATIONS.filter((cert) => {
+      return (
+        !trimmedQuery ||
+        cert.title.toLowerCase().includes(trimmedQuery) ||
+        cert.issuer.toLowerCase().includes(trimmedQuery) ||
+        cert.description.toLowerCase().includes(trimmedQuery)
+      );
+    });
+  }, [trimmedQuery]);
 
   const displayedOrbitCards = React.useMemo(() => {
     if (!isFiltered) {
-      return FOLIO_ORBIT_CARDS.map((card) => ({
+      return FOLIO_STAGE_CARDS.map((card) => ({
         ...card,
         cert: CERTIFICATIONS[card.certIdx],
       }));
     }
-    return filteredCerts.slice(0, FOLIO_ORBIT_CARDS.length).map((cert, i) => {
-      const slot = FOLIO_ORBIT_CARDS[i];
+    return filteredCerts.map((cert, i) => {
+      const origIdx = CERTIFICATIONS.indexOf(cert);
+      const matchedSlot =
+        FOLIO_STAGE_CARDS.find((s) => s.certIdx === origIdx) ||
+        FOLIO_STAGE_CARDS[i % FOLIO_STAGE_CARDS.length];
       return {
+        ...matchedSlot,
         cert,
-        title: cert.title,
-        sub: cert.issuer,
-        bg: slot.bg,
-        ink: slot.ink,
-        accentLine: slot.accentLine,
+        title: matchedSlot.title || cert.title,
+        sub: matchedSlot.sub || cert.issuer,
         badge: cert.badge,
-        posClass: slot.posClass,
       };
     });
   }, [isFiltered, filteredCerts]);
+
+  slotRefs.current = slotRefs.current.slice(0, displayedOrbitCards.length);
+
+  React.useEffect(() => {
+    const onResize = () => {
+      const next = window.innerWidth >= 1024;
+      setIsDesktop((prev) => (prev === next ? prev : next));
+    };
+    window.addEventListener("resize", onResize, { passive: true });
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+
+  React.useEffect(() => {
+    const sectionEl = sectionRef.current;
+    if (!sectionEl) return;
+
+    const reducedMotion =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const resetInlineStyles = (showWave2) => {
+      if (centerRef.current) {
+        centerRef.current.style.transform = "";
+        centerRef.current.style.opacity = "";
+      }
+      slotRefs.current.forEach((slotEl, i) => {
+        if (!slotEl) return;
+        const card = displayedOrbitCards[i];
+        slotEl.style.transform = "";
+        if (!showWave2 && card && card.wave === 2) {
+          slotEl.style.opacity = "0";
+          slotEl.style.pointerEvents = "none";
+        } else {
+          slotEl.style.opacity = "";
+          slotEl.style.pointerEvents = "";
+        }
+      });
+    };
+
+    if (isFiltered || reducedMotion) {
+      sectionEl.dataset.certProgress = "0.4500";
+      resetInlineStyles(isFiltered);
+      if (window.ScrollTrigger) {
+        window.ScrollTrigger.refresh();
+      }
+      return;
+    }
+
+    if (!isDesktop) {
+      sectionEl.dataset.certProgress = "0.4500";
+      resetInlineStyles(true);
+      let rafId = null;
+      const updateMobileParallax = () => {
+        rafId = null;
+        const rect = sectionEl.getBoundingClientRect();
+        const vh = window.innerHeight || 800;
+        const shift = Math.max(-1, Math.min(1, (vh * 0.45 - rect.top) / (vh * 1.1)));
+        slotRefs.current.forEach((slotEl, i) => {
+          if (!slotEl) return;
+          const dir = i % 2 === 0 ? -1 : 1;
+          const y = shift * dir * 8;
+          slotEl.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0)`;
+        });
+      };
+      const schedule = () => {
+        if (rafId === null) rafId = window.requestAnimationFrame(updateMobileParallax);
+      };
+      updateMobileParallax();
+      window.addEventListener("scroll", schedule, { passive: true });
+      return () => {
+        window.removeEventListener("scroll", schedule);
+        if (rafId !== null) window.cancelAnimationFrame(rafId);
+      };
+    }
+
+    // Desktop (>= 1024px) continuous 0 -> 1 scroll-scrubbed choreography
+    const parAnchor = smooth01(rangeP(0.45, 0.28, 0.72));
+
+    const applyProgress = (rawP) => {
+      const p = clamp01(rawP);
+      sectionEl.dataset.certProgress = p.toFixed(4);
+
+      if (centerRef.current) {
+        const tArr = smooth01(rangeP(p, 0.0, 0.28));
+        const tExit = smooth01(rangeP(p, 0.7, 1.0));
+        const cScale = (0.94 + 0.06 * tArr) * (1 - 0.03 * tExit);
+        const cY = (1 - tArr) * 22 - 52 * tExit;
+        const cOp = (0.38 + 0.62 * tArr) * (1 - 0.42 * tExit);
+        centerRef.current.style.transform = `translate3d(0, ${cY.toFixed(2)}px, 0) scale(${cScale.toFixed(4)})`;
+        centerRef.current.style.opacity = cOp.toFixed(3);
+      }
+
+      for (let i = 0; i < displayedOrbitCards.length; i++) {
+        const slotEl = slotRefs.current[i];
+        const card = displayedOrbitCards[i];
+        if (!slotEl || !card) continue;
+
+        if (card.wave === 1) {
+          const stagger = i * 0.011;
+          const tIn = smooth01(rangeP(p, stagger, 0.3 + stagger));
+          const parRaw = smooth01(rangeP(p, 0.28, 0.72)) - parAnchor;
+          const parDelta = parRaw * tIn;
+          const tOut = smooth01(rangeP(p, 0.7, 1.0));
+
+          const dx =
+            card.inwardX * (1 - tIn) +
+            card.side * (card.depth === "outer" ? 68 : 42) * tOut;
+          const dy =
+            card.inwardY * (1 - tIn) +
+            card.parallaxY * parDelta -
+            (card.depth === "outer" ? 168 : 118) * tOut;
+          const scale = (0.85 + 0.15 * tIn) * (1 - 0.06 * tOut);
+          const rot =
+            card.arrivalRot * (1 - tIn) +
+            card.driftRot * (parDelta / (1 - parAnchor)) +
+            card.side * 5.5 * tOut;
+          const topFade = card.topRow ? 1 - 0.36 * smooth01(rangeP(p, 0.5, 0.72)) : 1;
+          const opacity = (0.48 + 0.52 * tIn) * topFade * (1 - 0.92 * tOut);
+
+          slotEl.style.transform = `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${scale.toFixed(4)})`;
+          slotEl.style.opacity = opacity.toFixed(3);
+          slotEl.style.pointerEvents = opacity > 0.18 ? "auto" : "none";
+        } else {
+          const w = card.w2Idx || 0;
+          const tW2 = smooth01(rangeP(p, 0.47 + w * 0.024, 0.67 + w * 0.018));
+          const tOut = smooth01(rangeP(p, 0.72, 1.0));
+
+          const dx =
+            card.side *
+            (-26 * (1 - tW2) + (card.depth === "outer" ? 64 : 40) * tOut);
+          const dy =
+            (1 - tW2) * 195 -
+            tW2 * (card.depth === "outer" ? 36 : 18) -
+            (card.depth === "outer" ? 155 : 115) * tOut;
+          const scale = (0.85 + 0.15 * tW2) * (1 - 0.06 * tOut);
+          const rot = card.side * (-7 * (1 - tW2) + 5 * tOut);
+          const opacity = tW2 * (1 - 0.92 * tOut);
+
+          slotEl.style.transform = `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${scale.toFixed(4)})`;
+          slotEl.style.opacity = opacity.toFixed(3);
+          slotEl.style.pointerEvents = opacity > 0.25 ? "auto" : "none";
+        }
+      }
+    };
+
+    const computeRawProgress = () => {
+      const rect = sectionEl.getBoundingClientRect();
+      const vh = window.innerHeight || 900;
+      const startTop = vh * 0.28;
+      const endTop = vh * 0.96 - rect.height;
+      const total = startTop - endTop;
+      return total > 0 ? clamp01((startTop - rect.top) / total) : 0;
+    };
+
+    if (window.gsap) {
+      const proxy = { p: computeRawProgress() };
+      applyProgress(proxy.p);
+
+      const scrubTo = window.gsap.quickTo(proxy, "p", {
+        duration: 0.72,
+        ease: "power2.out",
+        onUpdate: () => applyProgress(proxy.p),
+      });
+
+      const onScroll = () => {
+        scrubTo(computeRawProgress());
+      };
+
+      const onResize = () => {
+        const nextP = computeRawProgress();
+        proxy.p = nextP;
+        applyProgress(nextP);
+      };
+
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onResize, { passive: true });
+
+      return () => {
+        window.removeEventListener("scroll", onScroll);
+        window.removeEventListener("resize", onResize);
+        window.gsap.killTweensOf(proxy);
+      };
+    }
+
+    // Zero-dependency critically-damped lerp fallback if GSAP CDN is offline
+    let currentP = computeRawProgress();
+    let targetP = currentP;
+    let rafId = null;
+    applyProgress(currentP);
+
+    const tick = () => {
+      const diff = targetP - currentP;
+      if (Math.abs(diff) < 0.0006) {
+        currentP = targetP;
+        applyProgress(currentP);
+        rafId = null;
+        return;
+      }
+      currentP += diff * 0.14;
+      applyProgress(currentP);
+      rafId = window.requestAnimationFrame(tick);
+    };
+
+    const onScroll = () => {
+      targetP = computeRawProgress();
+      if (rafId === null) rafId = window.requestAnimationFrame(tick);
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+    };
+  }, [isFiltered, isDesktop, displayedOrbitCards]);
 
   const modalPool = isFiltered && filteredCerts.length > 0 ? filteredCerts : CERTIFICATIONS;
   const activeModalIdx = selectedCert
@@ -2302,101 +3478,125 @@ function CertificationsSection() {
 
   return (
     <section
-      className="folio-section"
+      ref={sectionRef}
+      className={`folio-section ${isFiltered ? "is-filtered" : ""}`}
       id="certifications"
-      aria-label="Certification and Credential"
+      aria-label="Certification and Micro Credential"
     >
-      {/* Top Meta Bar */}
-      <div className="folio-top-bar">
-        <div className="folio-meta-left">
-          <span>{CERTIFICATIONS.length} verified credentials</span>
-          <span>Credly &amp; Coursera</span>
-        </div>
+      <div className="folio-sticky-stage" ref={stageRef}>
+        {/* Top Meta Bar (Pinned cleanly above floating cards) */}
+        <div className="folio-top-bar">
+          <div className="folio-meta-left">
+            <span>{CERTIFICATIONS.length} verified micro credentials</span>
+            <span>Credly &amp; Coursera</span>
+          </div>
 
-        <div className="folio-search-wrap">
-          <Lucide.Search size={14} />
-          <input
-            id="cert-search"
-            name="cert-search"
-            type="text"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search certifications & credentials..."
-            aria-label="Search certifications and credentials"
-          />
-        </div>
-
-        <button
-          type="button"
-          className="folio-shelf-pill"
-          onClick={openCredentialBrowser}
-        >
-          <span>All Credentials</span>
-          <span className="folio-shelf-count">{CERTIFICATIONS.length}</span>
-        </button>
-      </div>
-
-      {/* Orbiting Perimeter Credential Cards */}
-      <div className="folio-stage">
-        <div className="folio-orbit-layer" aria-label="Certification and Credential Gallery">
-          {displayedOrbitCards.map((card, i) => (
-            <button
-              key={`${card.title}-${i}`}
-              type="button"
-              className={`folio-card ${card.posClass}`}
-              style={{ backgroundColor: card.bg, color: card.ink }}
-              onClick={() => setSelectedCert(card.cert)}
-            >
-              {card.badge && (
-                <img src={card.badge} alt="" className="folio-card-badge" />
-              )}
-              <div className="folio-card-copy">
-                <span className="folio-card-title">{card.title}</span>
-                {card.accentLine && (
-                  <span
-                    className="folio-card-rule"
-                    style={{ backgroundColor: card.accentLine }}
-                  />
-                )}
-                <span className="folio-card-sub">{card.sub}</span>
-              </div>
-            </button>
-          ))}
-        </div>
-
-        <div className="folio-center">
-          <h2 className="folio-title">
-            Certification &amp;
-            <br />
-            Credential.
-          </h2>
-          <p className="folio-sub">
-            Verified badges and course certificates across cloud AI, UX design, data analytics, and software systems.
-          </p>
+          <div className="folio-search-wrap">
+            <Lucide.Search size={14} />
+            <input
+              id="cert-search"
+              name="cert-search"
+              type="text"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search certifications & micro credentials..."
+              aria-label="Search certifications and micro credentials"
+            />
+            {query && (
+              <button
+                type="button"
+                className="folio-search-clear"
+                onClick={() => setQuery("")}
+                aria-label="Clear search"
+              >
+                <Lucide.X size={13} />
+              </button>
+            )}
+          </div>
 
           <button
             type="button"
-            className="folio-cta"
+            className="folio-shelf-pill"
             onClick={openCredentialBrowser}
           >
-            <span>View Credentials</span>
-            <span>&#8594;</span>
+            <span>All Micro Credentials</span>
+            <span className="folio-shelf-count">{CERTIFICATIONS.length}</span>
           </button>
+        </div>
 
-          {isFiltered && filteredCerts.length === 0 && (
-            <p className="folio-sub" style={{ marginTop: "12px", fontSize: "0.84rem" }}>
-              No matching credentials found. Clear the search box to see all badges.
+        {/* Orbiting Perimeter Micro Credential Cards (Nested Scroll Slot + Hover Card) */}
+        <div className="folio-stage">
+          <div className="folio-orbit-layer" aria-label="Certification and Micro Credential Gallery">
+            {displayedOrbitCards.map((card, i) => (
+              <div
+                key={`${card.title}-${i}`}
+                ref={(el) => {
+                  slotRefs.current[i] = el;
+                }}
+                className={`folio-card-slot ${!isFiltered ? card.posClass : "folio-card-slot--filtered"} ${card.wave === 2 && !isFiltered ? "is-wave2" : ""}`}
+              >
+                <button
+                  type="button"
+                  className="folio-card"
+                  style={{
+                    backgroundColor: card.bg,
+                    color: card.ink,
+                    "--base-rot": isFiltered ? "0deg" : `${card.baseRot || 0}deg`,
+                  }}
+                  onClick={() => setSelectedCert(card.cert)}
+                >
+                  {card.badge && (
+                    <img src={card.badge} alt="" className="folio-card-badge" />
+                  )}
+                  <div className="folio-card-copy">
+                    <span className="folio-card-title">{card.title}</span>
+                    {card.accentLine && (
+                      <span
+                        className="folio-card-rule"
+                        style={{ backgroundColor: card.accentLine }}
+                      />
+                    )}
+                    <span className="folio-card-sub">{card.sub}</span>
+                  </div>
+                </button>
+              </div>
+            ))}
+          </div>
+
+          <div className="folio-center" ref={centerRef}>
+            <h2 className="folio-title">
+              Certification &amp;
+              <br />
+              <span className="folio-title-accent">Micro Credential.</span>
+            </h2>
+            <p className="folio-sub">
+              Verified badges and course certificates across cloud AI, UX design, data analytics, and software systems.
             </p>
-          )}
+
+            <button
+              type="button"
+              className="folio-cta"
+              onClick={openCredentialBrowser}
+            >
+              <span>View Micro Credentials</span>
+              <span>&#8594;</span>
+            </button>
+
+            {isFiltered && filteredCerts.length === 0 && (
+              <p className="folio-sub" style={{ marginTop: "12px", fontSize: "0.84rem" }}>
+                No matching micro credentials found. Clear the search box to see all badges.
+              </p>
+            )}
+          </div>
+        </div>
+
+        {/* Bottom Corner Hint */}
+        <div className="folio-bottom-bar">
+          <span className="folio-hint">Click any card to preview micro credential</span>
         </div>
       </div>
 
-      {/* Bottom Corner Hint */}
-      <div className="folio-bottom-bar">
-        <span className="folio-hint">Click any card to preview credential</span>
-      </div>
-
-      {/* Credential & Certificate Preview Modal */}
+      {/* Micro Credential & Certificate Preview Modal */}
       {selectedCert && (
         <div
           className="clay-modal-backdrop"
@@ -2415,12 +3615,12 @@ function CertificationsSection() {
                 {selectedCert.issuer} &bull; {selectedCert.date}
               </span>
               <div className="clay-modal-actions">
-                <div className="clay-modal-nav" role="group" aria-label="Browse credentials">
+                <div className="clay-modal-nav" role="group" aria-label="Browse micro credentials">
                   <button
                     type="button"
                     className="cert-modal-nav-btn"
                     onClick={() => stepModal(-1)}
-                    aria-label="Previous credential"
+                    aria-label="Previous micro credential"
                   >
                     <Lucide.ChevronLeft size={16} />
                   </button>
@@ -2431,7 +3631,7 @@ function CertificationsSection() {
                     type="button"
                     className="cert-modal-nav-btn"
                     onClick={() => stepModal(1)}
-                    aria-label="Next credential"
+                    aria-label="Next micro credential"
                   >
                     <Lucide.ChevronRight size={16} />
                   </button>
@@ -2440,7 +3640,7 @@ function CertificationsSection() {
                   type="button"
                   className="clay-close-btn"
                   onClick={() => setSelectedCert(null)}
-                  aria-label="Close credential"
+                  aria-label="Close micro credential"
                 >
                   <Lucide.X size={18} />
                 </button>
@@ -2456,7 +3656,7 @@ function CertificationsSection() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <span>{selectedCert.verifyLabel || "Verify Credential"}</span>
+                  <span>{selectedCert.verifyLabel || "Verify Micro Credential"}</span>
                   <Lucide.ExternalLink size={16} />
                 </a>
               </div>
@@ -2478,6 +3678,7 @@ function CertificationsSection() {
 function App() {
   const progressRef = useScrollProgress();
   useScrollReveal();
+  useSectionScrollMotion();
 
   React.useEffect(() => {
     if ("scrollRestoration" in window.history) {
@@ -2487,6 +3688,89 @@ function App() {
       window.history.replaceState(null, "", window.location.pathname + window.location.search);
     }
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+
+    const overlay = document.getElementById("launch-preloader");
+    if (!overlay) {
+      document.documentElement.dataset.preloaderState = "done";
+      document.documentElement.classList.add("is-launched");
+      return;
+    }
+
+    const reducedMotion =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const progressEl = document.getElementById("launch-preloader-progress");
+    const fillEl = document.getElementById("launch-preloader-fill");
+    const pctEl = document.getElementById("launch-preloader-pct");
+
+    document.documentElement.dataset.preloaderState = "loading";
+
+    let rafId = null;
+    let holdTimer = null;
+    let removeTimer = null;
+    let cancelled = false;
+    let fontsSettled = false;
+
+    const fontsDone = () => {
+      fontsSettled = true;
+    };
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(fontsDone).catch(fontsDone);
+    } else {
+      fontsSettled = true;
+    }
+    const fontFallbackTimer = window.setTimeout(fontsDone, 1400);
+
+    const minDuration = reducedMotion ? 180 : 1050;
+    const startTime = performance.now();
+
+    const setPercent = (pct) => {
+      const clamped = Math.max(0, Math.min(100, pct));
+      const whole = Math.round(clamped);
+      if (progressEl) progressEl.value = whole;
+      if (fillEl) fillEl.style.transform = `scaleX(${(clamped / 100).toFixed(4)})`;
+      if (pctEl) pctEl.textContent = `${String(whole).padStart(2, "0")}%`;
+    };
+
+    const finishPreloader = () => {
+      if (cancelled) return;
+      setPercent(100);
+      holdTimer = window.setTimeout(() => {
+        if (cancelled) return;
+        document.documentElement.dataset.preloaderState = "exiting";
+        document.documentElement.classList.add("is-launched");
+        overlay.classList.add("is-exiting");
+        removeTimer = window.setTimeout(() => {
+          if (cancelled) return;
+          document.documentElement.dataset.preloaderState = "done";
+          if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
+        }, reducedMotion ? 60 : 440);
+      }, reducedMotion ? 20 : 110);
+    };
+
+    const tick = (now) => {
+      if (cancelled) return;
+      const elapsed = now - startTime;
+      const raw = clamp01(elapsed / minDuration);
+      const eased = 1 - Math.pow(1 - raw, 3);
+      const displayPct = fontsSettled ? eased * 100 : Math.min(92, eased * 94);
+      setPercent(displayPct);
+
+      if (raw >= 1 && fontsSettled) {
+        finishPreloader();
+      } else {
+        rafId = window.requestAnimationFrame(tick);
+      }
+    };
+
+    rafId = window.requestAnimationFrame(tick);
+
+    return () => {
+      cancelled = true;
+      window.clearTimeout(fontFallbackTimer);
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+      if (holdTimer !== null) window.clearTimeout(holdTimer);
+      if (removeTimer !== null) window.clearTimeout(removeTimer);
+    };
   }, []);
 
   return (
