@@ -3677,6 +3677,173 @@ function CertificationsSection() {
   );
 }
 
+/* Swiss Editorial Custom Cursor (Fine Pointer Desktop Only, Zero Re-renders) */
+function CustomCursor() {
+  const rootRef = React.useRef(null);
+  const dotRef = React.useRef(null);
+  const ringRef = React.useRef(null);
+  const rippleRef = React.useRef(null);
+
+  React.useEffect(() => {
+    const finePointer =
+      window.matchMedia &&
+      window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const reducedMotion =
+      window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (!finePointer || reducedMotion) {
+      document.body.classList.remove("has-custom-cursor");
+      return;
+    }
+
+    const root = rootRef.current;
+    const dot = dotRef.current;
+    const ring = ringRef.current;
+    const ripple = rippleRef.current;
+    if (!root || !dot || !ring) return;
+
+    let tx = -100;
+    let ty = -100;
+    let rx = -100;
+    let ry = -100;
+    let visible = false;
+    let rafId = null;
+
+    const INTERACTIVE_SEL =
+      'a, button, [role="button"], .proj-square-wrap, .folio-card, .orbit-tool-card, .vertex-fan-card, .vertex-quick-chip';
+    const TEXT_SEL = 'input, textarea, [contenteditable="true"]';
+    const DARK_SEL =
+      '.hero-ed-nameplate, .hero-ed-contact-btn, .hero-ed-pill-link--primary, .proj-cta-pill, .folio-cta, .nav-links a.is-active, .vertex-step-btn.is-active, .vertex-welcome-submit, .clay-btn, .hero-ed-year-pill, .proj-modal-cta';
+    const ORANGE_SEL = '.hero-ed-primary-btn';
+
+    const updateContext = (target) => {
+      if (!target || !(target instanceof Element)) return;
+      const isNative = Boolean(target.closest("video"));
+      const isText = !isNative && Boolean(target.closest(TEXT_SEL));
+      const isInteractive = !isNative && !isText && Boolean(target.closest(INTERACTIVE_SEL));
+      const isDrag =
+        !isNative &&
+        !isText &&
+        !isInteractive &&
+        Boolean(target.closest(".orbit-sphere-stage"));
+      const isDark = !isNative && Boolean(target.closest(DARK_SEL));
+      const isOnOrange = !isNative && Boolean(target.closest(ORANGE_SEL));
+
+      root.classList.toggle("is-native", isNative);
+      root.classList.toggle("is-text", isText);
+      root.classList.toggle("is-hover", isInteractive);
+      root.classList.toggle("is-drag", isDrag);
+      root.classList.toggle("is-dark", isDark);
+      root.classList.toggle("is-on-orange", isOnOrange);
+    };
+
+    const tick = () => {
+      const dx = tx - rx;
+      const dy = ty - ry;
+      rx += dx * 0.2;
+      ry += dy * 0.2;
+      ring.style.transform = `translate3d(${rx.toFixed(2)}px, ${ry.toFixed(2)}px, 0)`;
+      if (Math.abs(dx) > 0.15 || Math.abs(dy) > 0.15) {
+        rafId = window.requestAnimationFrame(tick);
+      } else {
+        rx = tx;
+        ry = ty;
+        ring.style.transform = `translate3d(${rx.toFixed(2)}px, ${ry.toFixed(2)}px, 0)`;
+        rafId = null;
+      }
+    };
+
+    const wakeLoop = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(tick);
+      }
+    };
+
+    const onPointerMove = (e) => {
+      if (e.pointerType && e.pointerType !== "mouse" && e.pointerType !== "pen") {
+        document.body.classList.remove("has-custom-cursor");
+        root.classList.remove("is-visible");
+        visible = false;
+        return;
+      }
+      tx = e.clientX;
+      ty = e.clientY;
+      dot.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0)`;
+
+      if (!visible) {
+        visible = true;
+        rx = tx;
+        ry = ty;
+        ring.style.transform = `translate3d(${rx.toFixed(2)}px, ${ry.toFixed(2)}px, 0)`;
+        document.body.classList.add("has-custom-cursor");
+        root.classList.add("is-visible");
+      } else {
+        wakeLoop();
+      }
+      updateContext(e.target);
+    };
+
+    const onPointerDown = (e) => {
+      if (!visible || (e.pointerType && e.pointerType !== "mouse" && e.pointerType !== "pen")) {
+        return;
+      }
+      root.classList.add("is-down");
+      if (ripple && !root.classList.contains("is-native")) {
+        ripple.style.transform = `translate3d(${e.clientX.toFixed(1)}px, ${e.clientY.toFixed(1)}px, 0)`;
+        ripple.classList.remove("is-pulsing");
+        void ripple.offsetWidth;
+        ripple.classList.add("is-pulsing");
+      }
+    };
+
+    const onPointerUp = () => {
+      root.classList.remove("is-down");
+    };
+
+    const onPointerLeave = () => {
+      visible = false;
+      root.classList.remove("is-visible", "is-down");
+    };
+
+    const onPointerOver = (e) => {
+      if (visible) updateContext(e.target);
+    };
+
+    window.addEventListener("pointermove", onPointerMove, { passive: true });
+    window.addEventListener("pointerdown", onPointerDown, { passive: true });
+    window.addEventListener("pointerup", onPointerUp, { passive: true });
+    window.addEventListener("pointerover", onPointerOver, { passive: true });
+    document.addEventListener("mouseleave", onPointerLeave, { passive: true });
+    window.addEventListener("blur", onPointerLeave, { passive: true });
+
+    return () => {
+      document.body.classList.remove("has-custom-cursor");
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+      window.removeEventListener("pointermove", onPointerMove);
+      window.removeEventListener("pointerdown", onPointerDown);
+      window.removeEventListener("pointerup", onPointerUp);
+      window.removeEventListener("pointerover", onPointerOver);
+      document.removeEventListener("mouseleave", onPointerLeave);
+      window.removeEventListener("blur", onPointerLeave);
+    };
+  }, []);
+
+  return (
+    <div className="custom-cursor" ref={rootRef} aria-hidden="true">
+      <div className="custom-cursor-ripple" ref={rippleRef} />
+      <div className="custom-cursor-ring" ref={ringRef}>
+        <span className="custom-cursor-ring-shape">
+          <span className="custom-cursor-label">DRAG</span>
+        </span>
+      </div>
+      <div className="custom-cursor-dot" ref={dotRef}>
+        <span className="custom-cursor-dot-core" />
+      </div>
+    </div>
+  );
+}
+
 function App() {
   const progressRef = useScrollProgress();
   useScrollReveal();
@@ -3780,6 +3947,7 @@ function App() {
       <div className="scroll-progress-track" aria-hidden="true">
         <div className="scroll-progress-bar" ref={progressRef} />
       </div>
+      <CustomCursor />
       <Navbar />
       <main>
         <HomeHero />

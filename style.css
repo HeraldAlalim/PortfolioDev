@@ -167,6 +167,221 @@ p {
   }
 }
 
+/* --------------------------------------------------------------------------
+   Swiss Editorial Custom Cursor (Fine-Pointer Desktop Only, GPU-Composited)
+   -------------------------------------------------------------------------- */
+@media (hover: hover) and (pointer: fine) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor [role="button"],
+  body.has-custom-cursor .orbit-sphere-stage {
+    cursor: none !important;
+  }
+
+  body.has-custom-cursor input,
+  body.has-custom-cursor textarea,
+  body.has-custom-cursor [contenteditable="true"] {
+    cursor: text !important;
+  }
+
+  body.has-custom-cursor video {
+    cursor: auto !important;
+  }
+}
+
+.custom-cursor {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.custom-cursor.is-visible {
+  opacity: 1;
+}
+
+.custom-cursor.is-native {
+  opacity: 0;
+}
+
+.custom-cursor-dot,
+.custom-cursor-ring,
+.custom-cursor-ripple {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.custom-cursor-dot-core {
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: var(--accent-green);
+  transition:
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.2s ease,
+    opacity 0.18s ease;
+}
+
+.custom-cursor-ring-shape {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-left: -17px;
+  margin-top: -17px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(15, 82, 76, 0.36);
+  background: rgba(246, 245, 240, 0.14);
+  transition:
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    border-radius 0.2s ease,
+    width 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    margin 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.custom-cursor-label {
+  font-family: var(--font-mono);
+  font-size: 0.52rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #ffffff;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.16s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  user-select: none;
+}
+
+/* Interactive Link / Button Hover State */
+.custom-cursor.is-hover .custom-cursor-ring-shape {
+  transform: scale(1.42);
+  border-color: var(--accent-orange);
+  background: rgba(249, 115, 22, 0.08);
+}
+
+.custom-cursor.is-hover .custom-cursor-dot-core {
+  background: var(--accent-orange);
+  transform: scale(0.85);
+}
+
+/* High-Contrast Light Ring Over Dark Teal Surfaces */
+.custom-cursor.is-dark .custom-cursor-ring-shape {
+  border-color: rgba(255, 255, 255, 0.78);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.custom-cursor.is-dark .custom-cursor-dot-core {
+  background: #ffb074;
+}
+
+/* High-Contrast Crisp White/Teal Cursor Over Solid Orange Buttons */
+.custom-cursor.is-on-orange .custom-cursor-ring-shape {
+  border-color: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.custom-cursor.is-on-orange .custom-cursor-dot-core {
+  background: #ffffff;
+}
+
+/* Draggable 3D Tools Globe State */
+.custom-cursor.is-drag .custom-cursor-ring-shape {
+  width: 52px;
+  height: 52px;
+  margin-left: -26px;
+  margin-top: -26px;
+  border-color: var(--accent-green);
+  background: rgba(15, 82, 76, 0.92);
+  box-shadow: 0 10px 22px rgba(15, 82, 76, 0.22);
+}
+
+.custom-cursor.is-drag .custom-cursor-label {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.custom-cursor.is-drag .custom-cursor-dot-core {
+  opacity: 0;
+  transform: scale(0.2);
+}
+
+/* Text Input Caret State */
+.custom-cursor.is-text .custom-cursor-ring-shape {
+  width: 2px;
+  height: 22px;
+  margin-left: -1px;
+  margin-top: -11px;
+  border-radius: 2px;
+  border-color: var(--accent-orange);
+  background: var(--accent-orange);
+}
+
+.custom-cursor.is-text .custom-cursor-dot-core {
+  opacity: 0;
+}
+
+/* Tactile Press Compression */
+.custom-cursor.is-down .custom-cursor-ring-shape {
+  transform: scale(0.82);
+}
+
+.custom-cursor.is-hover.is-down .custom-cursor-ring-shape {
+  transform: scale(1.14);
+}
+
+.custom-cursor.is-drag.is-down .custom-cursor-ring-shape {
+  transform: scale(0.9);
+  background: var(--accent-orange);
+  border-color: var(--accent-orange);
+}
+
+/* Click Ripple Ring */
+.custom-cursor-ripple::before {
+  content: "";
+  display: block;
+  width: 34px;
+  height: 34px;
+  margin-left: -17px;
+  margin-top: -17px;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent-orange);
+  opacity: 0;
+  transform: scale(0.6);
+}
+
+.custom-cursor-ripple.is-pulsing::before {
+  animation: cursorRipple 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cursorRipple {
+  0% {
+    opacity: 0.72;
+    transform: scale(0.65);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.85);
+  }
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .custom-cursor {
+    display: none !important;
+  }
+}
+
 html,
 body {
   margin: 0;
