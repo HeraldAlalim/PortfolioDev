@@ -138,7 +138,7 @@ p {
   position: absolute;
   inset: 0;
   border-radius: 999px;
-  background: linear-gradient(90deg, var(--accent-green) 0%, var(--accent-green) 82%, var(--accent-orange) 100%);
+  background: var(--accent-green);
   transform-origin: left center;
   transform: scaleX(0);
   will-change: transform;
@@ -651,11 +651,13 @@ html::-webkit-scrollbar-button {
 
 .hero-ed-nameplate {
   position: absolute;
-  bottom: clamp(74px, 12vh, 152px);
+  bottom: clamp(24px, 3.8vh, 46px);
   left: 50%;
   transform: translate3d(-50%, 0, 0);
-  width: clamp(290px, 25vw, 440px);
-  padding: clamp(16px, 1.6vw, 22px) clamp(20px, 2vw, 28px);
+  width: fit-content;
+  min-width: clamp(320px, 28vw, 460px);
+  max-width: min(540px, 46vw);
+  padding: clamp(14px, 1.45vw, 20px) clamp(20px, 2vw, 28px);
   border-radius: 8px;
   background: linear-gradient(135deg, #0d3b37 0%, #0f524c 100%);
   border: 1px solid rgba(255, 255, 255, 0.14);
@@ -684,9 +686,9 @@ html::-webkit-scrollbar-button {
 
 .hero-ed-brand-text {
   font-family: "Inter", var(--font-body);
-  font-size: clamp(0.96rem, 1.25vw, 1.32rem);
+  font-size: clamp(0.84rem, 1.08vw, 1.18rem);
   font-weight: 800;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.11em;
   color: #ffffff;
   white-space: nowrap;
 }
@@ -952,6 +954,10 @@ html::-webkit-scrollbar-button {
   color: var(--accent-green);
 }
 
+.hero-ed-focus-item--orange {
+  color: var(--accent-orange);
+}
+
 .hero-ed-footer-right {
   display: flex;
   align-items: flex-end;
@@ -1041,8 +1047,8 @@ html::-webkit-scrollbar-button {
   }
 
   .hero-ed-nameplate {
-    bottom: 64px;
-    padding: 14px 20px;
+    bottom: 22px;
+    padding: 13px 18px;
   }
 
   .hero-ed-left {
@@ -1100,7 +1106,7 @@ html::-webkit-scrollbar-button {
   }
 
   .hero-ed-nameplate {
-    width: clamp(250px, 30vw, 340px);
+    min-width: clamp(280px, 34vw, 380px);
   }
 }
 
@@ -1294,18 +1300,30 @@ html::-webkit-scrollbar-button {
   }
 
   .hero-ed-nameplate {
-    bottom: 18px;
-    width: min(88vw, 320px);
-    padding: 14px 18px;
+    bottom: 12px;
+    width: min(92vw, 356px);
+    min-width: 0;
+    max-width: calc(100vw - 24px);
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  .hero-ed-brand {
+    gap: 8px;
+  }
+
+  .hero-ed-mark {
+    width: 19px;
+    height: 16px;
   }
 
   .hero-ed-brand-text {
-    font-size: 0.9rem;
-    letter-spacing: 0.12em;
+    font-size: clamp(0.72rem, 3.35vw, 0.86rem);
+    letter-spacing: 0.08em;
   }
 
   .hero-ed-brand-lines {
-    width: 34px;
+    width: 24px;
   }
 }
 

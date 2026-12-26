@@ -1133,7 +1133,7 @@ function HomeHero() {
         <div
           ref={nameplateRef}
           className="hero-ed-nameplate"
-          aria-label="Herald Alalim"
+          aria-label="Herald Vann D. Alalim"
         >
           <div className="hero-ed-brand">
             <svg
@@ -1147,7 +1147,7 @@ function HomeHero() {
                 fill="currentColor"
               />
             </svg>
-            <span className="hero-ed-brand-text">HERALD ALALIM</span>
+            <span className="hero-ed-brand-text">HERALD VANN D. ALALIM</span>
           </div>
           <span className="hero-ed-brand-lines" aria-hidden="true">
             <span />
@@ -1221,7 +1221,9 @@ function HomeHero() {
             <span className="hero-ed-focus-item hero-ed-focus-item--green">
               Machine Learning &amp; Web Apps
             </span>
-            <span className="hero-ed-focus-item">Software Engineering</span>
+            <span className="hero-ed-focus-item hero-ed-focus-item--orange">
+              Software Engineering
+            </span>
           </div>
 
           <div className="hero-ed-footer-right">
